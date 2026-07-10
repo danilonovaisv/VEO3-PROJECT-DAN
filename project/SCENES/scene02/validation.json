@@ -1,0 +1,175 @@
+{
+  "scene_id": "scene02",
+  "approval_threshold": "90%",
+  "rejection_criteria": "Any critical rule failure automatically rejects the scene.",
+  "rules": [
+    {
+      "id": "identity_consistency",
+      "category": "character",
+      "description": "Characters A and B must retain their distinct identities throughout the scene.",
+      "criteria": "No morphing or swapping of faces.",
+      "severity": "critical",
+      "auto_check": true
+    },
+    {
+      "id": "face_geometry",
+      "category": "character",
+      "description": "Facial proportions must match the Character Bible.",
+      "criteria": "No warped faces, correct jawlines and cheekbones.",
+      "severity": "critical",
+      "auto_check": true
+    },
+    {
+      "id": "beard_integrity",
+      "category": "character",
+      "description": "Character A must have a neat moustache only. Character B must have a short beard and moustache.",
+      "criteria": "No missing or extra facial hair.",
+      "severity": "critical",
+      "auto_check": true
+    },
+    {
+      "id": "hair_consistency",
+      "category": "character",
+      "description": "Hairstyles must remain consistent.",
+      "criteria": "No sudden hair length or color changes.",
+      "severity": "major",
+      "auto_check": true
+    },
+    {
+      "id": "glasses_presence",
+      "category": "character",
+      "description": "Character B must wear black rectangular glasses. Character A must not wear glasses.",
+      "criteria": "Glasses do not appear or disappear mid-scene.",
+      "severity": "critical",
+      "auto_check": true
+    },
+    {
+      "id": "wardrobe_lock",
+      "category": "character",
+      "description": "Clothing must match the reference frames.",
+      "criteria": "No sudden wardrobe changes.",
+      "severity": "major",
+      "auto_check": true
+    },
+    {
+      "id": "lighting_coherence",
+      "category": "lighting",
+      "description": "Lighting must remain stable.",
+      "criteria": "No flickering or sudden exposure changes.",
+      "severity": "major",
+      "auto_check": true
+    },
+    {
+      "id": "camera_stability",
+      "category": "camera",
+      "description": "Camera motion must be smooth.",
+      "criteria": "No jitter or rapid uncontrolled movement.",
+      "severity": "major",
+      "auto_check": true
+    },
+    {
+      "id": "depth_of_field",
+      "category": "camera",
+      "description": "Depth of field must match the preset.",
+      "criteria": "No sudden focus pops unless intended (rack focus).",
+      "severity": "minor",
+      "auto_check": true
+    },
+    {
+      "id": "character_consistency",
+      "category": "character",
+      "description": "General consistency check.",
+      "criteria": "Characters look like themselves.",
+      "severity": "critical",
+      "auto_check": true
+    },
+    {
+      "id": "object_stability",
+      "category": "scene",
+      "description": "Props must remain solid.",
+      "criteria": "No floating or morphing objects.",
+      "severity": "major",
+      "auto_check": true
+    },
+    {
+      "id": "hand_anatomy",
+      "category": "anatomy",
+      "description": "Hands must look natural.",
+      "criteria": "No malformed hands.",
+      "severity": "critical",
+      "auto_check": true
+    },
+    {
+      "id": "finger_count",
+      "category": "anatomy",
+      "description": "Correct number of fingers.",
+      "criteria": "Exactly 5 fingers per hand, no fused fingers.",
+      "severity": "critical",
+      "auto_check": true
+    },
+    {
+      "id": "body_anatomy",
+      "category": "anatomy",
+      "description": "Overall body structure must be correct.",
+      "criteria": "No extra limbs or fused bodies.",
+      "severity": "critical",
+      "auto_check": true
+    },
+    {
+      "id": "physics_realism",
+      "category": "motion",
+      "description": "Motion must follow physics.",
+      "criteria": "No unnatural gestures or cloth simulation errors.",
+      "severity": "major",
+      "auto_check": true
+    },
+    {
+      "id": "scene_continuity",
+      "category": "scene",
+      "description": "Background must remain consistent.",
+      "criteria": "No background replacement.",
+      "severity": "major",
+      "auto_check": true
+    },
+    {
+      "id": "transition_quality",
+      "category": "scene",
+      "description": "Transitions between frames must be smooth.",
+      "criteria": "No random transitions.",
+      "severity": "major",
+      "auto_check": true
+    },
+    {
+      "id": "no_text_overlay",
+      "category": "artifacts",
+      "description": "No text should be generated.",
+      "criteria": "No letters, words, or subtitles.",
+      "severity": "critical",
+      "auto_check": true
+    },
+    {
+      "id": "no_logos",
+      "category": "artifacts",
+      "description": "No logos should be generated.",
+      "criteria": "No brands or watermarks.",
+      "severity": "critical",
+      "auto_check": true
+    },
+    {
+      "id": "no_brands",
+      "category": "artifacts",
+      "description": "No brands on clothing.",
+      "criteria": "No readable shirt graphics.",
+      "severity": "minor",
+      "auto_check": true
+    },
+    {
+      "id": "no_artifacts",
+      "category": "artifacts",
+      "description": "No AI generation artifacts.",
+      "criteria": "No compression artifacts or blurry faces.",
+      "severity": "major",
+      "auto_check": true
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "project": "Parabéns Vini — Nova Fase",
+  "characters": [
+    {
+      "id": "character_a",
+      "name": "Danilo",
+      "role": "Friend, Author",
+      "face": {
+        "skin_tone": "Light skin",
+        "face_shape": "Friendly rounded facial proportions",
+        "eyes": {
+          "color": "Brown",
+          "shape": "Almond",
+          "brows": "Expressive curved eyebrows"
+        },
+        "nose": "Average, straight",
+        "mouth": "Medium, expressive"
+      },
+      "hair": {
+        "color": "Warm chestnut-brown",
+        "style": "Brushed upward and slightly to the side",
+        "length": "Short",
+        "texture": "Straight to wavy",
+        "hairline": "Normal"
+      },
+      "facial_hair": {
+        "type": "Moustache only",
+        "color": "Brown",
+        "coverage": "Upper lip",
+        "grooming": "Neat"
+      },
+      "glasses": {
+        "has_glasses": false,
+        "type": "None",
+        "frame_color": "None",
+        "lens_shape": "None"
+      },
+      "body": {
+        "build": "Slim average",
+        "height_relative": "Average height",
+        "posture": "Relaxed"
+      },
+      "distinguishing_features": [
+        "Arm tattoos"
+      ],
+      "expressions": {
+        "default": "Friendly, slightly smiling",
+        "range": "Warm smiles to energetic laughter"
+      },
+      "proportions": {
+        "head_to_body": "Normal",
+        "eye_size": "Normal"
+      }
+    },
+    {
+      "id": "character_b",
+      "name": "Vinicius",
+      "role": "Friend, Birthday Person",
+      "face": {
+        "skin_tone": "Light-to-medium skin",
+        "face_shape": "Friendly rounded facial proportions",
+        "eyes": {
+          "color": "Brown",
+          "shape": "Almond",
+          "brows": "Defined eyebrows"
+        },
+        "nose": "Average",
+        "mouth": "Medium"
+      },
+      "hair": {
+        "color": "Dark brown almost black",
+        "style": "Neatly trimmed sides, slightly longer on top",
+        "length": "Short",
+        "texture": "Straight",
+        "hairline": "Normal"
+      },
+      "facial_hair": {
+        "type": "Short beard and moustache",
+        "color": "Dark brown almost black",
+        "coverage": "Jawline, chin, upper lip",
+        "grooming": "Neat, short"
+      },
+      "glasses": {
+        "has_glasses": true,
+        "type": "Rectangular",
+        "frame_color": "Black",
+        "lens_shape": "Rectangular"
+      },
+      "body": {
+        "build": "Slim average",
+        "height_relative": "Average height",
+        "posture": "Relaxed"
+      },
+      "distinguishing_features": [
+        "Nose piercing (in real photos)"
+      ],
+      "expressions": {
+        "default": "Friendly, composed",
+        "range": "Restrained smiles to warm laughter"
+      },
+      "proportions": {
+        "head_to_body": "Normal",
+        "eye_size": "Normal"
+      }
+    }
+  ],
+  "identity_rules": [
+    "Preserve exact face geometry, skin tone, eye color, eyebrow shape, hairstyle, hairline, moustache, beard, glasses, body proportions",
+    "Character A must NEVER gain glasses or a beard",
+    "Character B must ALWAYS retain his black rectangular glasses and short beard",
+    "Never swap identities, facial features, clothing or positions"
+  ],
+  "wardrobe_rules": "Wardrobe changes per scene based on the mosaic master reference frames.",
+  "performance_rules": "Performances should be natural, expressive, and align with the stylized 3D feature-film look.",
+  "reference_images": [
+    {
+      "path": "../CHARACTER/ref_danilo_01.jpg",
+      "description": "Danilo real photo"
+    },
+    {
+      "path": "../CHARACTER/ref_danilo_02.jpg",
+      "description": "Vinicius real photo"
+    },
+    {
+      "path": "../CHARACTER/ref_duo_01.jpeg",
+      "description": "Danilo and Vinicius real photo together"
+    },
+    {
+      "path": "../CHARACTER/ref_duo_02.jpg",
+      "description": "Danilo and Vinicius real photo together (night)"
+    },
+    {
+      "path": "../CHARACTER/ref_duo_03.jpg",
+      "description": "Danilo and Vinicius real photo together (bar)"
+    },
+    {
+      "path": "../CHARACTER/ref_duo_04.jpg",
+      "description": "Danilo and Vinicius real photo together (party)"
+    }
+  ],
+  "consistency_notes": "Use strict negative prompting to prevent Character A from gaining a beard or glasses, and to prevent Character B from losing them."
+}

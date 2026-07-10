@@ -1,0 +1,11 @@
+{
+  "id": "handheld_soft",
+  "name": "Handheld Soft",
+  "lens": "40mm",
+  "focal_length": 40,
+  "speed": 0.5,
+  "direction": "organic",
+  "smoothing": "low",
+  "depth_of_field": "f/2.8",
+  "stabilization": "handheld"
+}

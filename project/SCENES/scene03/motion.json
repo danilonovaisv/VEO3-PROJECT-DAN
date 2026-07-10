@@ -1,0 +1,31 @@
+{
+  "scene_id": "scene03",
+  "presets_applied": [
+    "puppy",
+    "smile"
+  ],
+  "details": [
+    {
+      "id": "smile",
+      "name": "Smile",
+      "intensity": 0.2,
+      "speed": 0.3,
+      "secondary_motion": "cheek_lift",
+      "physics": "natural",
+      "hair_movement": "none",
+      "cloth_simulation": "minimal",
+      "facial_animation": "warm_closed"
+    },
+    {
+      "id": "puppy",
+      "name": "Puppy",
+      "intensity": 0.5,
+      "speed": 0.5,
+      "secondary_motion": "tail_wag_pant",
+      "physics": "natural_animal",
+      "hair_movement": "fur_sway",
+      "cloth_simulation": "n_a",
+      "facial_animation": "alert_happy"
+    }
+  ]
+}

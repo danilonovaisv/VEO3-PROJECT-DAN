@@ -1,0 +1,145 @@
+[
+  {
+    "id": "idle",
+    "name": "Idle",
+    "intensity": 0.1,
+    "speed": 0.1,
+    "secondary_motion": "subtle_sway",
+    "physics": "natural",
+    "hair_movement": "minimal",
+    "cloth_simulation": "minimal",
+    "facial_animation": "neutral"
+  },
+  {
+    "id": "breathing",
+    "name": "Breathing",
+    "intensity": 0.15,
+    "speed": 0.2,
+    "secondary_motion": "chest_rise",
+    "physics": "natural",
+    "hair_movement": "minimal",
+    "cloth_simulation": "subtle",
+    "facial_animation": "relaxed"
+  },
+  {
+    "id": "blinking",
+    "name": "Blinking",
+    "intensity": 0.1,
+    "speed": 0.3,
+    "secondary_motion": "eyelid_natural",
+    "physics": "natural",
+    "hair_movement": "none",
+    "cloth_simulation": "none",
+    "facial_animation": "neutral"
+  },
+  {
+    "id": "laugh",
+    "name": "Laugh",
+    "intensity": 0.5,
+    "speed": 0.6,
+    "secondary_motion": "shoulder_shake",
+    "physics": "natural",
+    "hair_movement": "bounce",
+    "cloth_simulation": "responsive",
+    "facial_animation": "joyful_open"
+  },
+  {
+    "id": "smile",
+    "name": "Smile",
+    "intensity": 0.2,
+    "speed": 0.3,
+    "secondary_motion": "cheek_lift",
+    "physics": "natural",
+    "hair_movement": "none",
+    "cloth_simulation": "minimal",
+    "facial_animation": "warm_closed"
+  },
+  {
+    "id": "walking",
+    "name": "Walking",
+    "intensity": 0.5,
+    "speed": 0.5,
+    "secondary_motion": "arm_swing",
+    "physics": "realistic",
+    "hair_movement": "natural_bounce",
+    "cloth_simulation": "responsive",
+    "facial_animation": "relaxed"
+  },
+  {
+    "id": "cooking",
+    "name": "Cooking",
+    "intensity": 0.4,
+    "speed": 0.5,
+    "secondary_motion": "arm_stir_gesture",
+    "physics": "realistic",
+    "hair_movement": "minimal",
+    "cloth_simulation": "apron_movement",
+    "facial_animation": "focused_happy"
+  },
+  {
+    "id": "hug",
+    "name": "Hug",
+    "intensity": 0.4,
+    "speed": 0.3,
+    "secondary_motion": "embrace_sway",
+    "physics": "natural",
+    "hair_movement": "contact_press",
+    "cloth_simulation": "fabric_press",
+    "facial_animation": "emotional_warm"
+  },
+  {
+    "id": "celebration",
+    "name": "Celebration",
+    "intensity": 0.7,
+    "speed": 0.7,
+    "secondary_motion": "arm_raise_jump",
+    "physics": "energetic",
+    "hair_movement": "wild_bounce",
+    "cloth_simulation": "dynamic_flutter",
+    "facial_animation": "ecstatic"
+  },
+  {
+    "id": "confetti",
+    "name": "Confetti",
+    "intensity": 0.6,
+    "speed": 0.6,
+    "secondary_motion": "flutter_fall",
+    "physics": "physics_sim",
+    "hair_movement": "wind_reactive",
+    "cloth_simulation": "wind_reactive",
+    "facial_animation": "joyful"
+  },
+  {
+    "id": "puppy",
+    "name": "Puppy",
+    "intensity": 0.5,
+    "speed": 0.5,
+    "secondary_motion": "tail_wag_pant",
+    "physics": "natural_animal",
+    "hair_movement": "fur_sway",
+    "cloth_simulation": "n_a",
+    "facial_animation": "alert_happy"
+  },
+  {
+    "id": "emotional",
+    "name": "Emotional",
+    "intensity": 0.3,
+    "speed": 0.2,
+    "secondary_motion": "tear_wipe_embrace",
+    "physics": "natural",
+    "hair_movement": "gentle_sway",
+    "cloth_simulation": "soft_press",
+    "facial_animation": "tender_moist_eyes"
+  },
+  {
+    "id": "business_pose",
+    "name": "Business Pose",
+    "intensity": 0.15,
+    "speed": 0.2,
+    "secondary_motion": "posture_adjust",
+    "physics": "natural",
+    "hair_movement": "styled_still",
+    "cloth_simulation": "suit_settle",
+    "facial_animation": "composed_confident"
+  }
+]

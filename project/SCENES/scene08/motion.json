@@ -1,0 +1,31 @@
+{
+  "scene_id": "scene08",
+  "presets_applied": [
+    "idle",
+    "breathing"
+  ],
+  "details": [
+    {
+      "id": "idle",
+      "name": "Idle",
+      "intensity": 0.1,
+      "speed": 0.1,
+      "secondary_motion": "subtle_sway",
+      "physics": "natural",
+      "hair_movement": "minimal",
+      "cloth_simulation": "minimal",
+      "facial_animation": "neutral"
+    },
+    {
+      "id": "breathing",
+      "name": "Breathing",
+      "intensity": 0.15,
+      "speed": 0.2,
+      "secondary_motion": "chest_rise",
+      "physics": "natural",
+      "hair_movement": "minimal",
+      "cloth_simulation": "subtle",
+      "facial_animation": "relaxed"
+    }
+  ]
+}

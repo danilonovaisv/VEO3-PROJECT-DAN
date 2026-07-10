@@ -1,0 +1,31 @@
+{
+  "scene_id": "scene06",
+  "presets_applied": [
+    "business_pose",
+    "smile"
+  ],
+  "details": [
+    {
+      "id": "smile",
+      "name": "Smile",
+      "intensity": 0.2,
+      "speed": 0.3,
+      "secondary_motion": "cheek_lift",
+      "physics": "natural",
+      "hair_movement": "none",
+      "cloth_simulation": "minimal",
+      "facial_animation": "warm_closed"
+    },
+    {
+      "id": "business_pose",
+      "name": "Business Pose",
+      "intensity": 0.15,
+      "speed": 0.2,
+      "secondary_motion": "posture_adjust",
+      "physics": "natural",
+      "hair_movement": "styled_still",
+      "cloth_simulation": "suit_settle",
+      "facial_animation": "composed_confident"
+    }
+  ]
+}

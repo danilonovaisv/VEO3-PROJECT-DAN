@@ -1,0 +1,8 @@
+{
+  "scene_id": "scene03",
+  "timecode": "00:08-00:12",
+  "duration_seconds": 4,
+  "recommended_model": "veo-3.1-quality",
+  "prompt": "The same two stylized 3D animated friends defined in the character consistency lock sit closely together against the soft warm pastel background from the uploaded frames, wearing the exact solid-color knit sweaters shown in the anchors and gently holding a small golden retriever puppy between them. The puppy remains the same size, color and breed throughout the shot, lifts its head, pants happily, blinks and gives two small natural tail wags while Character A softly strokes the top of its head and Character B supports its chest and rubs behind one ear. The men briefly look down at the puppy, then exchange a warm affectionate smile without changing their recognizable facial designs. The camera uses a very slow stabilized lateral slide combined with a subtle push-in, maintaining a cozy medium close-up with creamy depth of field, warm diffused lighting and delicate fur detail. Include quiet puppy breathing, one soft happy bark and subtle sweater movement when audio is supported. No dialogue, no lyrics and absolutely no written material, labels, logos or letters.",
+  "negative_prompt": "Apply the universal negative prompt. No puppy duplication, no changing breed, no distorted paws, no tongue deformation, no unstable fur and no hands passing through the puppy."
+}

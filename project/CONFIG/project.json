@@ -1,0 +1,76 @@
+{
+  "project_name": "Parabéns Vini — Nova Fase",
+  "description": "Video de aniversário estilo 3D feature-film",
+  "total_duration": 32,
+  "duration_per_scene": 4,
+  "scene_count": 8,
+  "format": "9:16",
+  "resolution": "1080x1920",
+  "fps": 24,
+  "recommended_model": "veo-3.1-quality",
+  "fallback_model": "veo-3.1-fast",
+  "generation_mode": "first_frame_last_frame",
+  "render_pipeline": "Google Flow API -> POST /v1/google-flow/videos using reference frames",
+  "consistency_strategy": "First and last frames used as anchors to guarantee character lock. Strict negative prompting applied.",
+  "assets": [
+    "mosaic_master.png",
+    "mosaic_vertical.jpg",
+    "mosaic_variant_01.png",
+    "mosaic_variant_02.png",
+    "mosaic_variant_03.png",
+    "soundtrack.wav",
+    "test_video.mp4"
+  ],
+  "scenes": [
+    {
+      "id": "scene01",
+      "timecode": "00:00-00:04",
+      "description": "Mosaic Awakens"
+    },
+    {
+      "id": "scene02",
+      "timecode": "00:04-00:08",
+      "description": "Close Friendship"
+    },
+    {
+      "id": "scene03",
+      "timecode": "00:08-00:12",
+      "description": "Puppy Scene"
+    },
+    {
+      "id": "scene04",
+      "timecode": "00:12-00:16",
+      "description": "Cooking Scene"
+    },
+    {
+      "id": "scene05",
+      "timecode": "00:16-00:20",
+      "description": "Celebration"
+    },
+    {
+      "id": "scene06",
+      "timecode": "00:20-00:24",
+      "description": "Formal/Social"
+    },
+    {
+      "id": "scene07",
+      "timecode": "00:24-00:28",
+      "description": "Emotional"
+    },
+    {
+      "id": "scene08",
+      "timecode": "00:28-00:32",
+      "description": "Living Mosaic Finale"
+    }
+  ],
+  "workflow_steps": [
+    "Preparation",
+    "Cropping",
+    "Upload",
+    "Generation",
+    "QA/Validation",
+    "Regeneration",
+    "Post-Production",
+    "Export"
+  ]
+}

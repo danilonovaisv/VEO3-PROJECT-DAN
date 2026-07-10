@@ -1,0 +1,156 @@
+[
+  {
+    "id": "close_portrait",
+    "name": "Close Portrait",
+    "lens": "85mm",
+    "focal_length": 85,
+    "speed": 0,
+    "direction": "static",
+    "smoothing": "high",
+    "depth_of_field": "f/1.8",
+    "stabilization": "tripod"
+  },
+  {
+    "id": "medium_portrait",
+    "name": "Medium Portrait",
+    "lens": "50mm",
+    "focal_length": 50,
+    "speed": 0,
+    "direction": "static",
+    "smoothing": "high",
+    "depth_of_field": "f/2.8",
+    "stabilization": "tripod"
+  },
+  {
+    "id": "wide_shot",
+    "name": "Wide Shot",
+    "lens": "24mm",
+    "focal_length": 24,
+    "speed": 0,
+    "direction": "static",
+    "smoothing": "high",
+    "depth_of_field": "f/5.6",
+    "stabilization": "tripod"
+  },
+  {
+    "id": "slow_dolly_in",
+    "name": "Slow Dolly In",
+    "lens": "50mm",
+    "focal_length": 50,
+    "speed": 0.3,
+    "direction": "forward",
+    "smoothing": "high",
+    "depth_of_field": "f/2.8",
+    "stabilization": "gimbal"
+  },
+  {
+    "id": "slow_dolly_out",
+    "name": "Slow Dolly Out",
+    "lens": "50mm",
+    "focal_length": 50,
+    "speed": 0.3,
+    "direction": "backward",
+    "smoothing": "high",
+    "depth_of_field": "f/2.8",
+    "stabilization": "gimbal"
+  },
+  {
+    "id": "orbit",
+    "name": "Orbit",
+    "lens": "35mm",
+    "focal_length": 35,
+    "speed": 0.4,
+    "direction": "circular",
+    "smoothing": "high",
+    "depth_of_field": "f/4.0",
+    "stabilization": "gimbal"
+  },
+  {
+    "id": "crane_up",
+    "name": "Crane Up",
+    "lens": "35mm",
+    "focal_length": 35,
+    "speed": 0.3,
+    "direction": "upward",
+    "smoothing": "high",
+    "depth_of_field": "f/5.6",
+    "stabilization": "crane"
+  },
+  {
+    "id": "crane_down",
+    "name": "Crane Down",
+    "lens": "35mm",
+    "focal_length": 35,
+    "speed": 0.3,
+    "direction": "downward",
+    "smoothing": "high",
+    "depth_of_field": "f/5.6",
+    "stabilization": "crane"
+  },
+  {
+    "id": "whip_pan",
+    "name": "Whip Pan",
+    "lens": "35mm",
+    "focal_length": 35,
+    "speed": 0.9,
+    "direction": "lateral",
+    "smoothing": "low",
+    "depth_of_field": "f/4.0",
+    "stabilization": "handheld"
+  },
+  {
+    "id": "rack_focus",
+    "name": "Rack Focus",
+    "lens": "85mm",
+    "focal_length": 85,
+    "speed": 0,
+    "direction": "static",
+    "smoothing": "high",
+    "depth_of_field": "f/1.4",
+    "stabilization": "tripod"
+  },
+  {
+    "id": "steady_cam",
+    "name": "Steady Cam",
+    "lens": "35mm",
+    "focal_length": 35,
+    "speed": 0.4,
+    "direction": "following",
+    "smoothing": "high",
+    "depth_of_field": "f/4.0",
+    "stabilization": "steadycam"
+  },
+  {
+    "id": "handheld_soft",
+    "name": "Handheld Soft",
+    "lens": "40mm",
+    "focal_length": 40,
+    "speed": 0.5,
+    "direction": "organic",
+    "smoothing": "low",
+    "depth_of_field": "f/2.8",
+    "stabilization": "handheld"
+  },
+  {
+    "id": "macro",
+    "name": "Macro",
+    "lens": "100mm",
+    "focal_length": 100,
+    "speed": 0.2,
+    "direction": "push_in",
+    "smoothing": "high",
+    "depth_of_field": "f/1.4",
+    "stabilization": "tripod"
+  },
+  {
+    "id": "hero_shot",
+    "name": "Hero Shot",
+    "lens": "24mm",
+    "focal_length": 24,
+    "speed": 0.5,
+    "direction": "pullback_reveal",
+    "smoothing": "high",
+    "depth_of_field": "f/5.6",
+    "stabilization": "gimbal"
+  }
+]

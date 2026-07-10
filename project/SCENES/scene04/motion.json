@@ -1,0 +1,31 @@
+{
+  "scene_id": "scene04",
+  "presets_applied": [
+    "cooking",
+    "laugh"
+  ],
+  "details": [
+    {
+      "id": "laugh",
+      "name": "Laugh",
+      "intensity": 0.5,
+      "speed": 0.6,
+      "secondary_motion": "shoulder_shake",
+      "physics": "natural",
+      "hair_movement": "bounce",
+      "cloth_simulation": "responsive",
+      "facial_animation": "joyful_open"
+    },
+    {
+      "id": "cooking",
+      "name": "Cooking",
+      "intensity": 0.4,
+      "speed": 0.5,
+      "secondary_motion": "arm_stir_gesture",
+      "physics": "realistic",
+      "hair_movement": "minimal",
+      "cloth_simulation": "apron_movement",
+      "facial_animation": "focused_happy"
+    }
+  ]
+}

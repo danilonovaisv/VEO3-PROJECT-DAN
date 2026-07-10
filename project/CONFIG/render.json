@@ -1,0 +1,22 @@
+{
+  "resolution": "1080x1920",
+  "frame_rate": 24,
+  "bitrate": "12Mbps",
+  "codec": "H.265",
+  "fallback_codec": "H.264",
+  "output_format": "mp4",
+  "quality": "high",
+  "prompt_adherence": 0.85,
+  "creativity": 0.3,
+  "motion_intensity": 0.5,
+  "physics": "realistic",
+  "lighting": "cinematic_warm",
+  "audio_mode": "ambient_sfx_only",
+  "render_mode": "quality",
+  "upscale": false,
+  "seed_strategy": "fixed_per_scene",
+  "retry_strategy": {
+    "max_retries": 3,
+    "validation_before_retry": true
+  }
+}

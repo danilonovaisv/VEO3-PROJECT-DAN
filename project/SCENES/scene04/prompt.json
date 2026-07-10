@@ -1,0 +1,8 @@
+{
+  "scene_id": "scene04",
+  "timecode": "00:12-00:16",
+  "duration_seconds": 4,
+  "recommended_model": "veo-3.1-quality",
+  "prompt": "The same two stylized 3D animated friends defined in the character consistency lock stand side by side in the bright cheerful cooking setup shown in the uploaded anchor frames, preserving the exact bowls, wooden spoon, countertop arrangement, apron colors and yellow background, while removing or avoiding every readable symbol or letter from the apron patterns. Character B steadily mixes thick cake batter inside a metal bowl as Character A lifts a small pinch of flour and playfully flicks it toward the air between them, creating one controlled soft white flour puff that remains clear of their eyes and faces. They react with spontaneous restrained laughter, glance at one another and continue holding the bowls securely without hand or utensil deformation. The camera begins in a waist-up two-shot, performs a smooth short arc to the right and adds a subtle crash push toward their expressions at the end, all with stable motion, warm high-key lighting, clean shadows and polished animated-film texture. Include gentle spoon-against-bowl sounds, a soft flour puff and brief laughter when audio is supported. No dialogue, no singing and no text, labels, packaging, numbers, logos or letters anywhere.",
+  "negative_prompt": "Apply the universal negative prompt. No large messy explosion, no flour covering their identities, no liquid splashing, no warped utensils and no floating bowl."
+}

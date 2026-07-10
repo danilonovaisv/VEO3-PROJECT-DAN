@@ -1,0 +1,61 @@
+- No text
+- No letters
+- No words
+- No subtitles
+- No captions
+- No birthday message
+- No title card
+- No numbers
+- No logos
+- No brands
+- No watermark
+- No signatures
+- No readable shirt graphics
+- No signs
+- No labels
+- No typographic symbols
+- No identity drift
+- No face morphing
+- No age changes
+- No skin-tone changes
+- No hairstyle changes
+- No beard changes
+- No glasses changes
+- No clothing changes
+- No disappearing glasses
+- No new facial hair
+- No photorealistic humans
+- No extra characters
+- No duplicated people
+- No extra arms
+- No extra hands
+- No extra fingers
+- No malformed hands
+- No malformed fingers
+- No fused limbs
+- No warped faces
+- No asymmetrical eyes
+- No floating objects
+- No floating props
+- No sudden wardrobe changes
+- No flickering
+- No flickering backgrounds
+- No unstable lighting
+- No lighting instability
+- No camera jitter
+- No rapid uncontrolled movement
+- No random transitions
+- No deformed puppy
+- No background replacement
+- No scene replacement
+- No random props
+- No AI artifacts
+- No compression artifacts
+- No low resolution
+- No cartoon effects
+- No unrealistic physics
+- No lip-sync issues
+- No blurry faces
+- No distorted hands
+- No unnatural gestures
+- No oversaturation

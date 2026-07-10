@@ -1,0 +1,11 @@
+{
+  "id": "steady_cam",
+  "name": "Steady Cam",
+  "lens": "35mm",
+  "focal_length": 35,
+  "speed": 0.4,
+  "direction": "following",
+  "smoothing": "high",
+  "depth_of_field": "f/4.0",
+  "stabilization": "steadycam"
+}

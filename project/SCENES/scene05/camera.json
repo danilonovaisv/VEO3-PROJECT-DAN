@@ -1,0 +1,11 @@
+{
+  "id": "hero_shot",
+  "name": "Hero Shot",
+  "lens": "24mm",
+  "focal_length": 24,
+  "speed": 0.5,
+  "direction": "pullback_reveal",
+  "smoothing": "high",
+  "depth_of_field": "f/5.6",
+  "stabilization": "gimbal"
+}

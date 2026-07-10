@@ -1,0 +1,8 @@
+{
+  "scene_id": "scene02",
+  "timecode": "00:04-00:08",
+  "duration_seconds": 4,
+  "recommended_model": "veo-3.1-quality",
+  "prompt": "The same two stylized 3D animated friends defined in the character consistency lock stand shoulder to shoulder against the clean light-blue gradient background from the supplied anchor frames, wearing the exact simple solid-color casual shirts shown in those frames. Character A, with chestnut hair and a neat moustache, turns slightly toward Character B; Character B, with dark hair, black rectangular glasses and a short beard, places one arm naturally around Character A's shoulder. Character A responds by resting his arm around Character B, and they share a brief genuine laugh before looking directly toward the camera with relaxed affectionate smiles. The camera makes a gentle stabilized push-in from a medium two-shot to a slightly tighter portrait, using an 50 mm cinematic lens feel, soft frontal key light, warm rim lighting and shallow depth of field. Their hands remain anatomically correct, their faces never morph and their movements stay small and believable. Include only soft clothing movement and a brief natural laugh when audio is supported; no spoken words, no singing and no visible text, graphics, logos or letters.",
+  "negative_prompt": "Apply the universal negative prompt. No exaggerated hugging, no open-mouth facial distortion, no hand crossing through shoulders and no changing shirt colors."
+}

@@ -1,0 +1,31 @@
+{
+  "scene_id": "scene02",
+  "presets_applied": [
+    "laugh",
+    "smile"
+  ],
+  "details": [
+    {
+      "id": "laugh",
+      "name": "Laugh",
+      "intensity": 0.5,
+      "speed": 0.6,
+      "secondary_motion": "shoulder_shake",
+      "physics": "natural",
+      "hair_movement": "bounce",
+      "cloth_simulation": "responsive",
+      "facial_animation": "joyful_open"
+    },
+    {
+      "id": "smile",
+      "name": "Smile",
+      "intensity": 0.2,
+      "speed": 0.3,
+      "secondary_motion": "cheek_lift",
+      "physics": "natural",
+      "hair_movement": "none",
+      "cloth_simulation": "minimal",
+      "facial_animation": "warm_closed"
+    }
+  ]
+}

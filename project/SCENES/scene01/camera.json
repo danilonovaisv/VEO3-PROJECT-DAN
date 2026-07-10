@@ -1,0 +1,11 @@
+{
+  "id": "slow_dolly_in",
+  "name": "Slow Dolly In",
+  "lens": "50mm",
+  "focal_length": 50,
+  "speed": 0.3,
+  "direction": "forward",
+  "smoothing": "high",
+  "depth_of_field": "f/2.8",
+  "stabilization": "gimbal"
+}

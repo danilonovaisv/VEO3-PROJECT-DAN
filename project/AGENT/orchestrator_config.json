@@ -1,0 +1,16 @@
+{
+  "agent_name": "Orchestrator",
+  "version": "1.0",
+  "project_path": "/Users/danilonovais/VEO3-PROJECT-DAN/project",
+  "model_preference": "veo-3.1-quality",
+  "generation_strategy": "first_frame_last_frame",
+  "auto_validation": true,
+  "auto_retry": true,
+  "max_concurrent_scenes": 2,
+  "output_format": "mp4",
+  "notification_settings": {
+    "on_success": true,
+    "on_failure": true,
+    "slack_webhook": ""
+  }
+}

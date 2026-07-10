@@ -1,0 +1,11 @@
+{
+  "id": "slow_dolly_out",
+  "name": "Slow Dolly Out",
+  "lens": "50mm",
+  "focal_length": 50,
+  "speed": 0.3,
+  "direction": "backward",
+  "smoothing": "high",
+  "depth_of_field": "f/2.8",
+  "stabilization": "gimbal"
+}

@@ -1,0 +1,31 @@
+{
+  "scene_id": "scene05",
+  "presets_applied": [
+    "celebration",
+    "confetti"
+  ],
+  "details": [
+    {
+      "id": "celebration",
+      "name": "Celebration",
+      "intensity": 0.7,
+      "speed": 0.7,
+      "secondary_motion": "arm_raise_jump",
+      "physics": "energetic",
+      "hair_movement": "wild_bounce",
+      "cloth_simulation": "dynamic_flutter",
+      "facial_animation": "ecstatic"
+    },
+    {
+      "id": "confetti",
+      "name": "Confetti",
+      "intensity": 0.6,
+      "speed": 0.6,
+      "secondary_motion": "flutter_fall",
+      "physics": "physics_sim",
+      "hair_movement": "wind_reactive",
+      "cloth_simulation": "wind_reactive",
+      "facial_animation": "joyful"
+    }
+  ]
+}
