@@ -1,0 +1,25 @@
+{
+  "scene": "scene02",
+  "first_frame_path": "/Users/danilonovais/VEO3-PROJECT-DAN/project/SCENES/scene02/first_frame.png",
+  "first_frame_hash": "8f1f7eaace245d375c1bdb9b4f3f8e55e901007d0d836993230051bd466f2c61",
+  "last_frame_path": "/Users/danilonovais/VEO3-PROJECT-DAN/project/SCENES/scene02/last_frame.png",
+  "last_frame_hash": "a56017a756cdc3e25e72aa4eeccbfb4986b7cb5d6f5568aeca8f8a23ebab8813",
+  "source_image": "./image/vine2.png",
+  "crop_bbox": [
+    0.0,
+    0.0,
+    0.333333,
+    0.333333
+  ],
+  "prompt": "Use only the assigned casual friendship panel, not the complete mosaic. The same two stylized 3D animated friends stand shoulder to shoulder against the clean light-blue gradient background, preserving the exact faces, hair, moustache, beard, black rectangular glasses, shirts and body proportions from the first frame. Character B places one arm naturally around Character A's shoulder, Character A responds by placing his arm around Character B, they share a brief genuine laugh and then look toward the camera with relaxed affectionate smiles. The camera performs a smooth visible push-in from a medium two-shot to a slightly tighter portrait. Natural blinking, breathing, shoulder movement and fabric response must remain visible throughout the clip. No static pose, no slideshow, no dialogue and no text.",
+  "negative_prompt": "No text, no letters, no words, no subtitles, no captions, no logos, no brands, no watermark, no signatures, no readable clothing graphics, no identity drift, no face morphing, no character swapping, no age change, no skin-tone change, no hairstyle change, no beard change, no disappearing glasses, no wardrobe change, no duplicated people, no extra people, no extra arms, no extra hands, no malformed fingers, no fused limbs, no warped face, no asymmetrical eyes, no floating objects, no deformed puppy, no camera jitter, no flickering, no lighting instability, no frozen video, no static image output, no slideshow, no random transitions.",
+  "duration_seconds": 4,
+  "aspect_ratio": "9:16",
+  "model_selected": "veo3-1-first-last-frame-to-video",
+  "parameters_supported": {
+    "resolution": "1080p",
+    "generate_audio": true,
+    "prompt_adherence": "maximum",
+    "character_consistency": "maximum"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "scene": "scene05",
+  "first_frame_path": "/Users/danilonovais/VEO3-PROJECT-DAN/project/SCENES/scene05/first_frame.png",
+  "first_frame_hash": "55ef2acfcbd9aeb7e82c611c1df2a82fb7e7c79351f63bf45fe38e72ab586c12",
+  "last_frame_path": "/Users/danilonovais/VEO3-PROJECT-DAN/project/SCENES/scene05/last_frame.png",
+  "last_frame_hash": "0bbdd77053841f504981e3f6b369d62e0c8e7230b76cbcf92c300d556208ddbc",
+  "source_image": "./image/vine2.png",
+  "crop_bbox": [
+    0.666667,
+    0.333333,
+    1.0,
+    0.666667
+  ],
+  "prompt": "Use only the assigned confetti celebration panel. The same two stylized 3D animated friends preserve the exact facial identities, hair, beard, moustache, glasses, colorful outfits and body proportions from the first frame. They bend their knees and perform one clearly visible synchronized joyful jump while raising their arms. Bright rectangular confetti falls naturally around them with gravity and slight air resistance. Hair and clothing show subtle secondary motion. The camera performs an energetic but stable dolly forward and tilts slightly upward to follow the jump. The action must progress from preparation to takeoff to the peak of the jump; do not hold a single static pose. No levitation, no repeated jumping, no dialogue and no text.",
+  "negative_prompt": "No text, no letters, no words, no subtitles, no captions, no logos, no brands, no watermark, no signatures, no readable clothing graphics, no identity drift, no face morphing, no character swapping, no age change, no skin-tone change, no hairstyle change, no beard change, no disappearing glasses, no wardrobe change, no duplicated people, no extra people, no extra arms, no extra hands, no malformed fingers, no fused limbs, no warped face, no asymmetrical eyes, no floating objects, no deformed puppy, no camera jitter, no flickering, no lighting instability, no frozen video, no static image output, no slideshow, no random transitions.",
+  "duration_seconds": 4,
+  "aspect_ratio": "9:16",
+  "model_selected": "veo3-1-first-last-frame-to-video",
+  "parameters_supported": {
+    "resolution": "1080p",
+    "generate_audio": true,
+    "prompt_adherence": "maximum",
+    "character_consistency": "maximum"
+  }
+}

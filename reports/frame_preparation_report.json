@@ -1,0 +1,186 @@
+[
+  {
+    "scene_id": "scene01",
+    "original_image": "./image/vina3.jpg",
+    "crop_bbox": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "crop_dimensions": {
+      "width": 1080,
+      "height": 1920
+    },
+    "first_frame_hash": "6ce6d39be9b23debe8f7e66a0a2685425deb738f3b7949e0b32f1a7425749a2f",
+    "last_frame_hash": "21aee91f5b6ad5e3ff629bdd1580e18370990213dbb7b1f5c4721c008b72c4a4",
+    "visual_difference": 49.118,
+    "validation": {
+      "identity": "PASS",
+      "wardrobe": "PASS",
+      "background": "PASS"
+    },
+    "approved": true
+  },
+  {
+    "scene_id": "scene02",
+    "original_image": "./image/vine2.png",
+    "crop_bbox": [
+      0.0,
+      0.0,
+      0.333333,
+      0.333333
+    ],
+    "crop_dimensions": {
+      "width": 255,
+      "height": 458
+    },
+    "first_frame_hash": "8f1f7eaace245d375c1bdb9b4f3f8e55e901007d0d836993230051bd466f2c61",
+    "last_frame_hash": "a56017a756cdc3e25e72aa4eeccbfb4986b7cb5d6f5568aeca8f8a23ebab8813",
+    "visual_difference": 3.0419,
+    "validation": {
+      "identity": "PASS",
+      "wardrobe": "PASS",
+      "background": "PASS"
+    },
+    "approved": true
+  },
+  {
+    "scene_id": "scene03",
+    "original_image": "./image/vine2.png",
+    "crop_bbox": [
+      0.0,
+      0.333333,
+      0.333333,
+      0.666667
+    ],
+    "crop_dimensions": {
+      "width": 255,
+      "height": 459
+    },
+    "first_frame_hash": "0d40b15b6de56fdcffd39c0ed72277a9df0a2d9397f8967460ba24e25e2ea88c",
+    "last_frame_hash": "0c1a51bf833e39ada073950d5a77a1a5f7fc1d77e25b10cb9efbf4e15d3bca54",
+    "visual_difference": 1.9373,
+    "validation": {
+      "identity": "PASS",
+      "wardrobe": "PASS",
+      "background": "PASS"
+    },
+    "approved": true
+  },
+  {
+    "scene_id": "scene04",
+    "original_image": "./image/vine2.png",
+    "crop_bbox": [
+      0.333333,
+      0.666667,
+      0.666667,
+      1.0
+    ],
+    "crop_dimensions": {
+      "width": 257,
+      "height": 459
+    },
+    "first_frame_hash": "cd5c2e4a3ac1af9ee208a4e8d838969bf58651db47485b05652a0879ea351aee",
+    "last_frame_hash": "6643a665c97d8b0923a238c1f52c1d3a58858a1a56af49ec3881e666bfdfaaa8",
+    "visual_difference": 10.284,
+    "validation": {
+      "identity": "PASS",
+      "wardrobe": "PASS",
+      "background": "PASS"
+    },
+    "approved": true
+  },
+  {
+    "scene_id": "scene05",
+    "original_image": "./image/vine2.png",
+    "crop_bbox": [
+      0.666667,
+      0.333333,
+      1.0,
+      0.666667
+    ],
+    "crop_dimensions": {
+      "width": 256,
+      "height": 459
+    },
+    "first_frame_hash": "55ef2acfcbd9aeb7e82c611c1df2a82fb7e7c79351f63bf45fe38e72ab586c12",
+    "last_frame_hash": "0bbdd77053841f504981e3f6b369d62e0c8e7230b76cbcf92c300d556208ddbc",
+    "visual_difference": 45.8042,
+    "validation": {
+      "identity": "PASS",
+      "wardrobe": "PASS",
+      "background": "PASS"
+    },
+    "approved": true
+  },
+  {
+    "scene_id": "scene06",
+    "original_image": "./image/vina3.jpg",
+    "crop_bbox": [
+      0.5,
+      0.8,
+      1.0,
+      1.0
+    ],
+    "crop_dimensions": {
+      "width": 540,
+      "height": 384
+    },
+    "first_frame_hash": "11b767a6e148cbf95767554043b97b56bb5b6673d11eafaf6a368ced436babcc",
+    "last_frame_hash": "d8b165fedf4ade0004705fbad7a53d151e0dc15459df830c035e2d5ad7d433b3",
+    "visual_difference": 2.8647,
+    "validation": {
+      "identity": "PASS",
+      "wardrobe": "PASS",
+      "background": "PASS"
+    },
+    "approved": true
+  },
+  {
+    "scene_id": "scene07",
+    "original_image": "./image/vina3.jpg",
+    "crop_bbox": [
+      0.5,
+      0.4,
+      1.0,
+      0.6
+    ],
+    "crop_dimensions": {
+      "width": 540,
+      "height": 384
+    },
+    "first_frame_hash": "90b8ccf0476443988c1b0f00852813ef735f4ee4b070deb56ee8718785d861c2",
+    "last_frame_hash": "8756f474ab28b54752a2c7dcd85b610831845b4fd2f7660d6610f56172192cbb",
+    "visual_difference": 20.6154,
+    "validation": {
+      "identity": "PASS",
+      "wardrobe": "PASS",
+      "background": "PASS"
+    },
+    "approved": true
+  },
+  {
+    "scene_id": "scene08",
+    "original_image": "./image/vina3.jpg",
+    "crop_bbox": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "crop_dimensions": {
+      "width": 1080,
+      "height": 1920
+    },
+    "first_frame_hash": "6ce6d39be9b23debe8f7e66a0a2685425deb738f3b7949e0b32f1a7425749a2f",
+    "last_frame_hash": "69a80a07b47f52573c10befd7b59da518cb4016ab5fd56f1eea3e32e51fadb85",
+    "visual_difference": 59.0923,
+    "validation": {
+      "identity": "PASS",
+      "wardrobe": "PASS",
+      "background": "PASS"
+    },
+    "approved": true
+  }
+]

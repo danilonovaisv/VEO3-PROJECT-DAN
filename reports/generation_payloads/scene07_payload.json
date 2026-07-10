@@ -1,0 +1,25 @@
+{
+  "scene": "scene07",
+  "first_frame_path": "/Users/danilonovais/VEO3-PROJECT-DAN/project/SCENES/scene07/first_frame.png",
+  "first_frame_hash": "90b8ccf0476443988c1b0f00852813ef735f4ee4b070deb56ee8718785d861c2",
+  "last_frame_path": "/Users/danilonovais/VEO3-PROJECT-DAN/project/SCENES/scene07/last_frame.png",
+  "last_frame_hash": "8756f474ab28b54752a2c7dcd85b610831845b4fd2f7660d6610f56172192cbb",
+  "source_image": "./image/vina3.jpg",
+  "crop_bbox": [
+    0.5,
+    0.4,
+    1.0,
+    0.6
+  ],
+  "prompt": "Use only the assigned emotional panel. The same two stylized 3D animated friends preserve their exact facial identities, hairstyles, moustache, beard, black rectangular glasses, clothing colors and body proportions from the first frame. One friend's eyes become slightly moist. The other notices and gently draws him into a natural supportive side embrace. One fingertip discreetly wipes a single small tear, then both breathe out and form warm hopeful smiles. The camera performs a slow intimate push-in with stable cinematic movement. Hands, shoulders, breathing, tear, eye direction and expressions must animate clearly but remain restrained. Do not produce a frozen emotional portrait, exaggerated crying, dialogue or text.",
+  "negative_prompt": "No text, no letters, no words, no subtitles, no captions, no logos, no brands, no watermark, no signatures, no readable clothing graphics, no identity drift, no face morphing, no character swapping, no age change, no skin-tone change, no hairstyle change, no beard change, no disappearing glasses, no wardrobe change, no duplicated people, no extra people, no extra arms, no extra hands, no malformed fingers, no fused limbs, no warped face, no asymmetrical eyes, no floating objects, no deformed puppy, no camera jitter, no flickering, no lighting instability, no frozen video, no static image output, no slideshow, no random transitions.",
+  "duration_seconds": 4,
+  "aspect_ratio": "9:16",
+  "model_selected": "veo3-1-first-last-frame-to-video",
+  "parameters_supported": {
+    "resolution": "1080p",
+    "generate_audio": true,
+    "prompt_adherence": "maximum",
+    "character_consistency": "maximum"
+  }
+}

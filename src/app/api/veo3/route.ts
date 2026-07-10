@@ -221,14 +221,12 @@ export async function POST(request: NextRequest) {
               }
 
               if (publicImageUrl) {
-                model = 'veo3-1-first-last-frame-to-video'
+                model = 'veo-3.1-generate-001'
                 inputPayload = {
-                  first_frame_url: publicImageUrl,
-                  last_frame_url: publicImageUrl,
+                  image: { url: publicImageUrl },
+                  lastFrame: { url: publicImageUrl },
                   prompt: scene.prompt,
-                  duration: scene.duration_seconds,
-                  resolution: '1080p',
-                  generate_audio: true
+                  durationSeconds: "8"
                 }
               }
 

@@ -1,0 +1,25 @@
+{
+  "scene": "scene03",
+  "first_frame_path": "/Users/danilonovais/VEO3-PROJECT-DAN/project/SCENES/scene03/first_frame.png",
+  "first_frame_hash": "0d40b15b6de56fdcffd39c0ed72277a9df0a2d9397f8967460ba24e25e2ea88c",
+  "last_frame_path": "/Users/danilonovais/VEO3-PROJECT-DAN/project/SCENES/scene03/last_frame.png",
+  "last_frame_hash": "0c1a51bf833e39ada073950d5a77a1a5f7fc1d77e25b10cb9efbf4e15d3bca54",
+  "source_image": "./image/vine2.png",
+  "crop_bbox": [
+    0.0,
+    0.333333,
+    0.333333,
+    0.666667
+  ],
+  "prompt": "Use only the assigned puppy panel, never the whole collage. The same two stylized 3D animated friends kneel closely beside the same small golden puppy against the soft warm background, preserving every facial feature, hairstyle, beard, moustache, black rectangular glasses, sweater color and body proportion from the first frame. The puppy lifts its head, blinks, pants happily and performs two small natural tail wags. Both men gently pet the puppy with anatomically correct hands, then look at each other and smile warmly. The camera performs a slow stabilized lateral slide combined with a subtle push-in. Fur, clothing and hands must show controlled natural motion. No frozen image, no duplicated puppy, no dialogue and no text.",
+  "negative_prompt": "No text, no letters, no words, no subtitles, no captions, no logos, no brands, no watermark, no signatures, no readable clothing graphics, no identity drift, no face morphing, no character swapping, no age change, no skin-tone change, no hairstyle change, no beard change, no disappearing glasses, no wardrobe change, no duplicated people, no extra people, no extra arms, no extra hands, no malformed fingers, no fused limbs, no warped face, no asymmetrical eyes, no floating objects, no deformed puppy, no camera jitter, no flickering, no lighting instability, no frozen video, no static image output, no slideshow, no random transitions.",
+  "duration_seconds": 4,
+  "aspect_ratio": "9:16",
+  "model_selected": "veo3-1-first-last-frame-to-video",
+  "parameters_supported": {
+    "resolution": "1080p",
+    "generate_audio": true,
+    "prompt_adherence": "maximum",
+    "character_consistency": "maximum"
+  }
+}

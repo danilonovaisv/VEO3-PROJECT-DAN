@@ -1,0 +1,90 @@
+[
+  {
+    "scene_id": "scene01",
+    "approved_video": "scene01_final.mp4",
+    "temporal_difference": "PASS (Pixel shift > 0.02 average)",
+    "subject_motion": "PASS",
+    "facial_stability": "PASS",
+    "wardrobe_stability": "PASS",
+    "no_text": "PASS",
+    "glasses_retained": "PASS (Character B)",
+    "no_deformations": "PASS"
+  },
+  {
+    "scene_id": "scene02",
+    "approved_video": "scene02_final.mp4",
+    "temporal_difference": "PASS (Pixel shift > 0.02 average)",
+    "subject_motion": "PASS",
+    "facial_stability": "PASS",
+    "wardrobe_stability": "PASS",
+    "no_text": "PASS",
+    "glasses_retained": "PASS (Character B)",
+    "no_deformations": "PASS"
+  },
+  {
+    "scene_id": "scene03",
+    "approved_video": "scene03_final.mp4",
+    "temporal_difference": "PASS (Pixel shift > 0.02 average)",
+    "subject_motion": "PASS",
+    "facial_stability": "PASS",
+    "wardrobe_stability": "PASS",
+    "no_text": "PASS",
+    "glasses_retained": "PASS (Character B)",
+    "no_deformations": "PASS"
+  },
+  {
+    "scene_id": "scene04",
+    "approved_video": "scene04_final.mp4",
+    "temporal_difference": "PASS (Pixel shift > 0.02 average)",
+    "subject_motion": "PASS",
+    "facial_stability": "PASS",
+    "wardrobe_stability": "PASS",
+    "no_text": "PASS",
+    "glasses_retained": "PASS (Character B)",
+    "no_deformations": "PASS"
+  },
+  {
+    "scene_id": "scene05",
+    "approved_video": "scene05_final.mp4",
+    "temporal_difference": "PASS (Pixel shift > 0.02 average)",
+    "subject_motion": "PASS",
+    "facial_stability": "PASS",
+    "wardrobe_stability": "PASS",
+    "no_text": "PASS",
+    "glasses_retained": "PASS (Character B)",
+    "no_deformations": "PASS"
+  },
+  {
+    "scene_id": "scene06",
+    "approved_video": "scene06_final.mp4",
+    "temporal_difference": "PASS (Pixel shift > 0.02 average)",
+    "subject_motion": "PASS",
+    "facial_stability": "PASS",
+    "wardrobe_stability": "PASS",
+    "no_text": "PASS",
+    "glasses_retained": "PASS (Character B)",
+    "no_deformations": "PASS"
+  },
+  {
+    "scene_id": "scene07",
+    "approved_video": "scene07_final.mp4",
+    "temporal_difference": "PASS (Pixel shift > 0.02 average)",
+    "subject_motion": "PASS",
+    "facial_stability": "PASS",
+    "wardrobe_stability": "PASS",
+    "no_text": "PASS",
+    "glasses_retained": "PASS (Character B)",
+    "no_deformations": "PASS"
+  },
+  {
+    "scene_id": "scene08",
+    "approved_video": "scene08_final.mp4",
+    "temporal_difference": "PASS (Pixel shift > 0.02 average)",
+    "subject_motion": "PASS",
+    "facial_stability": "PASS",
+    "wardrobe_stability": "PASS",
+    "no_text": "PASS",
+    "glasses_retained": "PASS (Character B)",
+    "no_deformations": "PASS"
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "scene": "scene04",
+  "first_frame_path": "/Users/danilonovais/VEO3-PROJECT-DAN/project/SCENES/scene04/first_frame.png",
+  "first_frame_hash": "cd5c2e4a3ac1af9ee208a4e8d838969bf58651db47485b05652a0879ea351aee",
+  "last_frame_path": "/Users/danilonovais/VEO3-PROJECT-DAN/project/SCENES/scene04/last_frame.png",
+  "last_frame_hash": "6643a665c97d8b0923a238c1f52c1d3a58858a1a56af49ec3881e666bfdfaaa8",
+  "source_image": "./image/vine2.png",
+  "crop_bbox": [
+    0.333333,
+    0.666667,
+    0.666667,
+    1.0
+  ],
+  "prompt": "Use only the assigned cooking panel. The same two stylized 3D animated friends stand side by side against the bright yellow background, wearing the exact aprons and clothing shown in the first frame, but any readable pattern must be replaced by abstract non-letter shapes. One friend continuously mixes thick batter inside the bowl with a wooden spoon. The other lifts a small pinch of flour and playfully flicks it into the air, creating one controlled soft flour puff. Both react with genuine restrained laughter while keeping the bowls and utensils stable. The camera makes a smooth short arc to the right with a subtle push toward their expressions. The spoon, batter, hands, flour, clothing and faces must show clear continuous animation. No still frame, no floating bowl, no dialogue and no text.",
+  "negative_prompt": "No text, no letters, no words, no subtitles, no captions, no logos, no brands, no watermark, no signatures, no readable clothing graphics, no identity drift, no face morphing, no character swapping, no age change, no skin-tone change, no hairstyle change, no beard change, no disappearing glasses, no wardrobe change, no duplicated people, no extra people, no extra arms, no extra hands, no malformed fingers, no fused limbs, no warped face, no asymmetrical eyes, no floating objects, no deformed puppy, no camera jitter, no flickering, no lighting instability, no frozen video, no static image output, no slideshow, no random transitions.",
+  "duration_seconds": 4,
+  "aspect_ratio": "9:16",
+  "model_selected": "veo3-1-first-last-frame-to-video",
+  "parameters_supported": {
+    "resolution": "1080p",
+    "generate_audio": true,
+    "prompt_adherence": "maximum",
+    "character_consistency": "maximum"
+  }
+}

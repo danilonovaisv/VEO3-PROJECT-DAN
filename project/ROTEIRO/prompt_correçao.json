@@ -1,0 +1,421 @@
+{
+  "project"          : {
+    "id": "parabens-vini-nova-fase",
+    "title": "Parabéns, Vini — Nova Fase",
+    "root_path": ".",
+    "assets_root": "./image",
+    "scenes_root": "./scenes",
+    "outputs_root": "./outputs",
+    "aspect_ratio": "9:16",
+    "target_resolution": {"width": 1080, "height": 1920},
+    "total_duration_seconds": 32,
+    "scene_duration_seconds": 4,
+    "scene_count": 8,
+    "generation_rule": "Every scene must use its own explicitly assigned source image and crop. Never reuse the complete mosaic as the visual input for scenes 2 through 7.",
+    "context7_requirement": "Before preparing or generating scenes, consult @Context7 for the latest documented workflow for Flow, Veo, image-to-video, first-frame, last-frame, frame interpolation, reference images and supported model fallback behavior.",
+    "text_policy": "Do not generate titles, captions, words, letters, logos, labels or readable graphics. All text will be added in post-production.",
+    "audio_policy": "Do not generate lyrics, narration or spoken dialogue. Ambient sound effects may be generated only when supported and must remain subtle.",
+    "character_lock": {
+      "character_a": "Adult light-skinned man, short warm chestnut-brown hair brushed upward, neat brown moustache, brown eyes, no glasses, slim average-height build, rounded stylized 3D facial proportions.",
+      "character_b": "Adult light-to-medium-skinned man, short dark brown hair with trimmed sides, black rectangular glasses, short dark beard and moustache, brown eyes, slim average-height build, rounded stylized 3D facial proportions.",
+      "mandatory_rules": [
+        "Character A must never gain glasses or a full beard.",
+        "Character B must always retain black rectangular glasses and a short dark beard.",
+        "Never swap the two characters.",
+        "Preserve face geometry, skin tone, hairstyle, facial hair, body proportions and relative height.",
+        "Preserve the clothing shown in each scene's first frame.",
+        "Do not add extra characters.",
+        "Do not transform the stylized 3D characters into photorealistic humans."
+      ]
+    },
+    "global_negative_prompt": "No text, no letters, no words, no subtitles, no captions, no logos, no brands, no watermark, no signatures, no readable clothing graphics, no identity drift, no face morphing, no character swapping, no age change, no skin-tone change, no hairstyle change, no beard change, no disappearing glasses, no wardrobe change, no duplicated people, no extra people, no extra arms, no extra hands, no malformed fingers, no fused limbs, no warped face, no asymmetrical eyes, no floating objects, no deformed puppy, no camera jitter, no flickering, no lighting instability, no frozen video, no static image output, no slideshow, no random transitions."
+  },
+  "asset_catalog"    : {
+    "vina" : {
+      "path"             : "./image/vina.png",
+      "role"             : "secondary mosaic reference",
+      "use_as_full_frame": false
+    },
+    "vina3": {
+      "path": "./image/vina3.jpg",
+      "role": "main 2-column by 5-row collage",
+      "grid": {"columns": 2, "rows": 5}
+    },
+    "vine2": {
+      "path": "./image/vine2.png",
+      "role": "main 3-column by 3-row collage",
+      "grid": {"columns": 3, "rows": 3}
+    },
+    "vine4": {
+      "path": "./image/vine4.png",
+      "role": "secondary 3-column by 3-row collage",
+      "grid": {"columns": 3, "rows": 3}
+    },
+    "vine5": {
+      "path": "./image/vine5.png",
+      "role": "additional pose and action reference",
+      "grid": {"columns": 3, "rows": 3}
+    },
+    "music": {
+      "path"                       : "./music/Vinaaaaa.wav",
+      "role"                       : "post-production soundtrack only",
+      "use_during_video_generation": false
+    }
+  },
+  "frame_preparation": {
+    "required": true,
+    "output_format": "PNG",
+    "output_resolution": {"width": 1080, "height": 1920},
+    "crop_strategy": "Extract only the assigned panel for scenes 2 through 7, then expand it to 9:16 using background extension that matches the panel gradient. Never stretch faces or bodies.",
+    "first_frame_rule": "Create first_frame.png from the exact assigned panel crop.",
+    "last_frame_rule": "Create last_frame.png as a new keyframe derived from first_frame.png, preserving the exact characters, wardrobe, background and lighting while changing only the final pose described by the scene.",
+    "last_frame_prohibition": "Do not use an identical copy of first_frame.png as last_frame.png. Identical anchor frames can suppress visible motion.",
+    "last_frame_generation": "Use an image-edit or image-to-image workflow approved by the latest @Context7 documentation. Identity preservation must be prioritized over pose magnitude.",
+    "comparison_rule": "Calculate and record a visual difference between first and last frames. Reject the pair when the images are effectively identical or when identity drift is detected."
+  },
+  "scenes"           : [
+    {
+      "scene_id": "scene01",
+      "timecode": "00:00-00:04",
+      "duration_seconds": 4,
+      "source_image": "./image/vina3.jpg",
+      "source_usage": "full_image",
+      "crop": { "type": "full", "normalized_bbox": [0.0, 0.0, 1.0, 1.0] },
+      "frame_files": {
+        "first": "./scenes/scene01/first_frame.png",
+        "last" : "./scenes/scene01/last_frame.png"
+      },
+      "last_frame_target": "The same complete collage, slightly closer, with selected characters showing subtle awakened smiles and natural eye direction while the grid remains unchanged.",
+      "motion_required": [
+        "slow dolly in",
+        "subtle layered parallax",
+        "natural blinking in selected panels",
+        "subtle breathing",
+        "small restrained smiles"
+      ],
+      "prompt": "A complete vertical 9:16 collage of colorful friendship memories featuring the same two stylized 3D animated men. Begin with the exact complete collage composition from the supplied first frame. The camera performs a clearly visible but gentle slow dolly in with subtle cinematic parallax between the panels. Selected characters gradually come alive through natural blinking, soft breathing, tiny head movements and restrained warm smiles, while the panel layout, clothing, props, puppy and background colors remain perfectly stable. Preserve the two character identities exactly. Premium stylized 3D animated-film lighting, polished fabric detail, soft depth of field and warm emotional atmosphere. The clip must contain continuous visible motion from beginning to end and must not resemble a static image. No dialogue, no lyrics and no visible text.",
+      "camera": {
+        "shot"         : "full collage wide shot",
+        "movement"     : "slow dolly in",
+        "intensity"    : 0.35,
+        "stabilization": "high"
+      },
+      "validation": {
+        "must_show_motion"       : true,
+        "minimum_motion_events"  : 4,
+        "must_preserve_full_grid": true,
+        "reject_if_static"       : true
+      }
+    },
+    {
+      "scene_id": "scene02",
+      "timecode": "00:04-00:08",
+      "duration_seconds": 4,
+      "source_image": "./image/vine2.png",
+      "source_usage": "single_panel_crop",
+      "panel": {
+        "column": 1,
+        "row": 1,
+        "description": "Casual friendship portrait, both men in light shirts with arms around each other."
+      },
+      "crop": {
+        "type"           : "grid_panel",
+        "normalized_bbox": [0.0, 0.0, 0.333333, 0.333333]
+      },
+      "frame_files": {
+        "first": "./scenes/scene02/first_frame.png",
+        "last" : "./scenes/scene02/last_frame.png"
+      },
+      "last_frame_target": "Both friends have placed their arms naturally around each other's shoulders and are looking toward the camera with relaxed smiles.",
+      "motion_required": [
+        "turn slightly toward each other",
+        "place arms around shoulders",
+        "brief natural laugh",
+        "look toward camera",
+        "gentle camera push-in"
+      ],
+      "prompt": "Use only the assigned casual friendship panel, not the complete mosaic. The same two stylized 3D animated friends stand shoulder to shoulder against the clean light-blue gradient background, preserving the exact faces, hair, moustache, beard, black rectangular glasses, shirts and body proportions from the first frame. Character B places one arm naturally around Character A's shoulder, Character A responds by placing his arm around Character B, they share a brief genuine laugh and then look toward the camera with relaxed affectionate smiles. The camera performs a smooth visible push-in from a medium two-shot to a slightly tighter portrait. Natural blinking, breathing, shoulder movement and fabric response must remain visible throughout the clip. No static pose, no slideshow, no dialogue and no text.",
+      "camera": {
+        "shot"     : "medium two-shot",
+        "movement" : "gentle dolly in",
+        "lens"     : "50mm equivalent",
+        "intensity": 0.4
+      },
+      "validation": {
+        "expected_panel"            : "vine2 row 1 column 1",
+        "reject_if_full_mosaic_used": true,
+        "reject_if_arms_do_not_move": true,
+        "reject_if_static"          : true
+      }
+    },
+    {
+      "scene_id": "scene03",
+      "timecode": "00:08-00:12",
+      "duration_seconds": 4,
+      "source_image": "./image/vine2.png",
+      "source_usage": "single_panel_crop",
+      "panel": {
+        "column"     : 1,
+        "row"        : 2,
+        "description": "Both friends kneeling beside a golden puppy."
+      },
+      "crop": {
+        "type"           : "grid_panel",
+        "normalized_bbox": [0.0, 0.333333, 0.333333, 0.666667]
+      },
+      "frame_files": {
+        "first": "./scenes/scene03/first_frame.png",
+        "last" : "./scenes/scene03/last_frame.png"
+      },
+      "last_frame_target": "The puppy looks happily toward the camera with its tail in a raised wagging position while both friends are gently petting it and smiling at each other.",
+      "motion_required": [
+        "puppy blinks",
+        "puppy pants gently",
+        "two visible tail wags",
+        "both friends pet the puppy",
+        "friends exchange a smile",
+        "slow lateral camera slide"
+      ],
+      "prompt": "Use only the assigned puppy panel, never the whole collage. The same two stylized 3D animated friends kneel closely beside the same small golden puppy against the soft warm background, preserving every facial feature, hairstyle, beard, moustache, black rectangular glasses, sweater color and body proportion from the first frame. The puppy lifts its head, blinks, pants happily and performs two small natural tail wags. Both men gently pet the puppy with anatomically correct hands, then look at each other and smile warmly. The camera performs a slow stabilized lateral slide combined with a subtle push-in. Fur, clothing and hands must show controlled natural motion. No frozen image, no duplicated puppy, no dialogue and no text.",
+      "camera": {
+        "shot"     : "cozy medium shot",
+        "movement" : "slow lateral slide and subtle push-in",
+        "intensity": 0.35
+      },
+      "validation": {
+        "expected_panel"                : "vine2 row 2 column 1",
+        "reject_if_full_mosaic_used"    : true,
+        "reject_if_puppy_tail_is_static": true,
+        "reject_if_puppy_is_deformed"   : true,
+        "reject_if_static"              : true
+      }
+    },
+    {
+      "scene_id": "scene04",
+      "timecode": "00:12-00:16",
+      "duration_seconds": 4,
+      "source_image": "./image/vine2.png",
+      "source_usage": "single_panel_crop",
+      "panel": {
+        "column": 2,
+        "row": 3,
+        "description": "Cooking scene with aprons, wooden spoon and mixing bowl."
+      },
+      "crop": {
+        "type"           : "grid_panel",
+        "normalized_bbox": [0.333333, 0.666667, 0.666667, 1.0]
+      },
+      "frame_files": {
+        "first": "./scenes/scene04/first_frame.png",
+        "last" : "./scenes/scene04/last_frame.png"
+      },
+      "last_frame_target": "One friend is still mixing the batter while a small controlled flour puff hangs between them and both are laughing.",
+      "motion_required": [
+        "continuous circular batter mixing",
+        "small flour flick",
+        "controlled flour puff",
+        "friends laugh",
+        "short camera arc"
+      ],
+      "prompt": "Use only the assigned cooking panel. The same two stylized 3D animated friends stand side by side against the bright yellow background, wearing the exact aprons and clothing shown in the first frame, but any readable pattern must be replaced by abstract non-letter shapes. One friend continuously mixes thick batter inside the bowl with a wooden spoon. The other lifts a small pinch of flour and playfully flicks it into the air, creating one controlled soft flour puff. Both react with genuine restrained laughter while keeping the bowls and utensils stable. The camera makes a smooth short arc to the right with a subtle push toward their expressions. The spoon, batter, hands, flour, clothing and faces must show clear continuous animation. No still frame, no floating bowl, no dialogue and no text.",
+      "camera": {
+        "shot"     : "waist-up two-shot",
+        "movement" : "short arc right and subtle push-in",
+        "intensity": 0.5
+      },
+      "validation": {
+        "expected_panel"                : "vine2 row 3 column 2",
+        "reject_if_full_mosaic_used"    : true,
+        "reject_if_batter_is_not_moving": true,
+        "reject_if_flour_action_missing": true,
+        "reject_if_static"              : true
+      }
+    },
+    {
+      "scene_id": "scene05",
+      "timecode": "00:16-00:20",
+      "duration_seconds": 4,
+      "source_image": "./image/vine2.png",
+      "source_usage": "single_panel_crop",
+      "panel": {
+        "column": 3,
+        "row": 2,
+        "description": "Colorful celebration scene with both friends jumping beneath confetti."
+      },
+      "crop": {
+        "type"           : "grid_panel",
+        "normalized_bbox": [0.666667, 0.333333, 1.0, 0.666667]
+      },
+      "frame_files": {
+        "first": "./scenes/scene05/first_frame.png",
+        "last" : "./scenes/scene05/last_frame.png"
+      },
+      "last_frame_target": "Both friends are near the peak of one synchronized joyful jump, arms raised, with colored confetti falling around them.",
+      "motion_required": [
+        "bend knees",
+        "one synchronized jump",
+        "raise arms",
+        "falling confetti",
+        "subtle clothing motion",
+        "camera tilt upward"
+      ],
+      "prompt": "Use only the assigned confetti celebration panel. The same two stylized 3D animated friends preserve the exact facial identities, hair, beard, moustache, glasses, colorful outfits and body proportions from the first frame. They bend their knees and perform one clearly visible synchronized joyful jump while raising their arms. Bright rectangular confetti falls naturally around them with gravity and slight air resistance. Hair and clothing show subtle secondary motion. The camera performs an energetic but stable dolly forward and tilts slightly upward to follow the jump. The action must progress from preparation to takeoff to the peak of the jump; do not hold a single static pose. No levitation, no repeated jumping, no dialogue and no text.",
+      "camera": {
+        "shot"     : "medium full-body shot",
+        "movement" : "dolly forward with upward tilt",
+        "intensity": 0.6
+      },
+      "validation": {
+        "expected_panel"            : "vine2 row 2 column 3",
+        "reject_if_full_mosaic_used": true,
+        "reject_if_jump_missing"    : true,
+        "reject_if_confetti_static" : true,
+        "reject_if_static"          : true
+      }
+    },
+    {
+      "scene_id": "scene06",
+      "timecode": "00:20-00:24",
+      "duration_seconds": 4,
+      "source_image": "./image/vina3.jpg",
+      "source_usage": "single_panel_crop",
+      "panel": {
+        "column"     : 2,
+        "row"        : 5,
+        "description": "Formal portrait with both men wearing dark suits."
+      },
+      "crop": {
+        "type"           : "grid_panel",
+        "normalized_bbox": [0.5, 0.8, 1.0, 1.0]
+      },
+      "frame_files": {
+        "first": "./scenes/scene06/first_frame.png",
+        "last" : "./scenes/scene06/last_frame.png"
+      },
+      "last_frame_target": "Both friends retain formal posture but now show subtle confident smiles after a small nod and cuff adjustment.",
+      "motion_required": [
+        "subtle breathing",
+        "small confident nod",
+        "brief cuff adjustment",
+        "restrained smiles",
+        "precise slow dolly in"
+      ],
+      "prompt": "Use only the assigned formal-suit panel, not the complete collage. The same two stylized 3D animated friends stand upright in their exact dark tailored suits against the deep blue studio background. Preserve their faces, hairstyle, moustache, beard, black rectangular glasses, ties, lapels and body proportions precisely. They begin with composed professional expressions. Character A gives one small confident nod, Character B makes one subtle jacket-cuff adjustment, and both gradually develop understated proud smiles. The camera performs a precise slow dolly in from a medium portrait to a tighter chest-up composition. Breathing, eye movement, jacket fabric and facial expressions must animate continuously but subtly. No static portrait, no dialogue and no text.",
+      "camera": {
+        "shot"     : "formal medium portrait",
+        "movement" : "precise slow dolly in",
+        "lens"     : "85mm equivalent",
+        "intensity": 0.25
+      },
+      "validation": {
+        "expected_panel"                : "vina3 row 5 column 2",
+        "reject_if_full_mosaic_used"    : true,
+        "reject_if_no_expression_change": true,
+        "reject_if_static"              : true
+      }
+    },
+    {
+      "scene_id": "scene07",
+      "timecode": "00:24-00:28",
+      "duration_seconds": 4,
+      "source_image": "./image/vina3.jpg",
+      "source_usage": "single_panel_crop",
+      "panel": {
+        "column": 2,
+        "row": 3,
+        "description": "Emotional close portrait with one friend showing a tear."
+      },
+      "crop": {
+        "type"           : "grid_panel",
+        "normalized_bbox": [0.5, 0.4, 1.0, 0.6]
+      },
+      "frame_files": {
+        "first": "./scenes/scene07/first_frame.png",
+        "last" : "./scenes/scene07/last_frame.png"
+      },
+      "last_frame_target": "The friends are in a gentle side embrace while one wipes a single small tear and both finish with hopeful smiles.",
+      "motion_required": [
+        "eyes become slightly moist",
+        "supportive side embrace",
+        "wipe one tear",
+        "soft exhale",
+        "hopeful smile",
+        "intimate camera push-in"
+      ],
+      "prompt": "Use only the assigned emotional panel. The same two stylized 3D animated friends preserve their exact facial identities, hairstyles, moustache, beard, black rectangular glasses, clothing colors and body proportions from the first frame. One friend's eyes become slightly moist. The other notices and gently draws him into a natural supportive side embrace. One fingertip discreetly wipes a single small tear, then both breathe out and form warm hopeful smiles. The camera performs a slow intimate push-in with stable cinematic movement. Hands, shoulders, breathing, tear, eye direction and expressions must animate clearly but remain restrained. Do not produce a frozen emotional portrait, exaggerated crying, dialogue or text.",
+      "camera": {
+        "shot"     : "intimate medium close-up",
+        "movement" : "slow stabilized push-in",
+        "intensity": 0.3
+      },
+      "validation": {
+        "expected_panel"               : "vina3 row 3 column 2",
+        "reject_if_full_mosaic_used"   : true,
+        "reject_if_embrace_missing"    : true,
+        "reject_if_tear_action_missing": true,
+        "reject_if_static"             : true
+      }
+    },
+    {
+      "scene_id": "scene08",
+      "timecode": "00:28-00:32",
+      "duration_seconds": 4,
+      "source_image": "./image/vina3.jpg",
+      "source_usage": "full_image",
+      "crop": { "type": "full", "normalized_bbox": [0.0, 0.0, 1.0, 1.0] },
+      "frame_files": {
+        "first": "./scenes/scene08/first_frame.png",
+        "last" : "./scenes/scene08/last_frame.png"
+      },
+      "last_frame_target": "The same complete collage seen slightly farther away, with the entire grid intact and clean visual breathing room for a separate post-production title card.",
+      "motion_required": [
+        "all panels animate simultaneously with restrained independent motion",
+        "puppy movement",
+        "batter mixing",
+        "confetti falling",
+        "small smiles and blinks",
+        "supportive embrace",
+        "large smooth dolly out"
+      ],
+      "prompt": "Return to the complete vertical 9:16 friendship collage. Every panel is now alive at the same time with controlled independent animation: one pair shares a small laugh, one pair gently pets the puppy, one mixes batter, confetti falls around the celebrating friends, the suited pair develops subtle smiles, and the emotional pair shares a supportive embrace. Preserve the exact collage grid, characters, wardrobe, props, backgrounds and identities. The camera begins close enough to perceive the animated memories and performs a large smooth cinematic dolly out with layered parallax, finishing on the complete unified mural. Every panel must contain restrained visible motion; the result must not be a still image with only a zoom effect. No dialogue, no lyrics and no generated text.",
+      "camera": {
+        "shot"         : "complete collage reveal",
+        "movement"     : "large smooth dolly out",
+        "intensity"    : 0.5,
+        "stabilization": "maximum"
+      },
+      "validation": {
+        "must_show_multiple_animated_panels": true,
+        "minimum_independently_animated_panels": 6,
+        "must_preserve_full_grid": true,
+        "reject_if_only_camera_zoom_moves": true,
+        "reject_if_static": true
+      }
+    }
+  ],
+  "execution_guards" : {
+    "before_generation": [
+      "Confirm that every scene points to the source_image and crop defined in this file.",
+      "Generate and inspect scene-specific first_frame.png and last_frame.png.",
+      "Confirm that scenes 2 through 7 contain only one selected panel, never a complete mosaic.",
+      "Confirm that first and last frames are not pixel-identical.",
+      "Confirm that the last frame preserves the same character identities and wardrobe.",
+      "Write a scene_mapping_report.json before any video generation begins."
+    ],
+    "during_generation": [
+      "Submit each scene independently.",
+      "Use the scene-specific first and last frames.",
+      "Include the complete scene prompt and the global negative prompt.",
+      "Do not use a cached image input from the previous scene.",
+      "Clear or recreate the generation request between scenes.",
+      "Ensure the requested motion is explicitly present in the generation payload."
+    ],
+    "after_generation" : [
+      "Reject clips with no subject animation.",
+      "Reject clips where only the camera zooms over a static image when character motion is required.",
+      "Reject clips generated from the wrong source panel.",
+      "Reject identity drift, missing glasses, changed beard, changed clothing or malformed hands.",
+      "Save a contact sheet and motion-validation report for every accepted clip."
+    ]
+  }
+}

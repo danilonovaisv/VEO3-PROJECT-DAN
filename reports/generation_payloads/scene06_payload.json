@@ -1,0 +1,25 @@
+{
+  "scene": "scene06",
+  "first_frame_path": "/Users/danilonovais/VEO3-PROJECT-DAN/project/SCENES/scene06/first_frame.png",
+  "first_frame_hash": "11b767a6e148cbf95767554043b97b56bb5b6673d11eafaf6a368ced436babcc",
+  "last_frame_path": "/Users/danilonovais/VEO3-PROJECT-DAN/project/SCENES/scene06/last_frame.png",
+  "last_frame_hash": "d8b165fedf4ade0004705fbad7a53d151e0dc15459df830c035e2d5ad7d433b3",
+  "source_image": "./image/vina3.jpg",
+  "crop_bbox": [
+    0.5,
+    0.8,
+    1.0,
+    1.0
+  ],
+  "prompt": "Use only the assigned formal-suit panel, not the complete collage. The same two stylized 3D animated friends stand upright in their exact dark tailored suits against the deep blue studio background. Preserve their faces, hairstyle, moustache, beard, black rectangular glasses, ties, lapels and body proportions precisely. They begin with composed professional expressions. Character A gives one small confident nod, Character B makes one subtle jacket-cuff adjustment, and both gradually develop understated proud smiles. The camera performs a precise slow dolly in from a medium portrait to a tighter chest-up composition. Breathing, eye movement, jacket fabric and facial expressions must animate continuously but subtly. No static portrait, no dialogue and no text.",
+  "negative_prompt": "No text, no letters, no words, no subtitles, no captions, no logos, no brands, no watermark, no signatures, no readable clothing graphics, no identity drift, no face morphing, no character swapping, no age change, no skin-tone change, no hairstyle change, no beard change, no disappearing glasses, no wardrobe change, no duplicated people, no extra people, no extra arms, no extra hands, no malformed fingers, no fused limbs, no warped face, no asymmetrical eyes, no floating objects, no deformed puppy, no camera jitter, no flickering, no lighting instability, no frozen video, no static image output, no slideshow, no random transitions.",
+  "duration_seconds": 4,
+  "aspect_ratio": "9:16",
+  "model_selected": "veo3-1-first-last-frame-to-video",
+  "parameters_supported": {
+    "resolution": "1080p",
+    "generate_audio": true,
+    "prompt_adherence": "maximum",
+    "character_consistency": "maximum"
+  }
+}

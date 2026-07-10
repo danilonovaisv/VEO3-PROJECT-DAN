@@ -1,0 +1,25 @@
+{
+  "scene": "scene01",
+  "first_frame_path": "/Users/danilonovais/VEO3-PROJECT-DAN/project/SCENES/scene01/first_frame.png",
+  "first_frame_hash": "6ce6d39be9b23debe8f7e66a0a2685425deb738f3b7949e0b32f1a7425749a2f",
+  "last_frame_path": "/Users/danilonovais/VEO3-PROJECT-DAN/project/SCENES/scene01/last_frame.png",
+  "last_frame_hash": "21aee91f5b6ad5e3ff629bdd1580e18370990213dbb7b1f5c4721c008b72c4a4",
+  "source_image": "./image/vina3.jpg",
+  "crop_bbox": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+  ],
+  "prompt": "A complete vertical 9:16 collage of colorful friendship memories featuring the same two stylized 3D animated men. Begin with the exact complete collage composition from the supplied first frame. The camera performs a clearly visible but gentle slow dolly in with subtle cinematic parallax between the panels. Selected characters gradually come alive through natural blinking, soft breathing, tiny head movements and restrained warm smiles, while the panel layout, clothing, props, puppy and background colors remain perfectly stable. Preserve the two character identities exactly. Premium stylized 3D animated-film lighting, polished fabric detail, soft depth of field and warm emotional atmosphere. The clip must contain continuous visible motion from beginning to end and must not resemble a static image. No dialogue, no lyrics and no visible text.",
+  "negative_prompt": "No text, no letters, no words, no subtitles, no captions, no logos, no brands, no watermark, no signatures, no readable clothing graphics, no identity drift, no face morphing, no character swapping, no age change, no skin-tone change, no hairstyle change, no beard change, no disappearing glasses, no wardrobe change, no duplicated people, no extra people, no extra arms, no extra hands, no malformed fingers, no fused limbs, no warped face, no asymmetrical eyes, no floating objects, no deformed puppy, no camera jitter, no flickering, no lighting instability, no frozen video, no static image output, no slideshow, no random transitions.",
+  "duration_seconds": 4,
+  "aspect_ratio": "9:16",
+  "model_selected": "veo3-1-first-last-frame-to-video",
+  "parameters_supported": {
+    "resolution": "1080p",
+    "generate_audio": true,
+    "prompt_adherence": "maximum",
+    "character_consistency": "maximum"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "scene": "scene08",
+  "first_frame_path": "/Users/danilonovais/VEO3-PROJECT-DAN/project/SCENES/scene08/first_frame.png",
+  "first_frame_hash": "6ce6d39be9b23debe8f7e66a0a2685425deb738f3b7949e0b32f1a7425749a2f",
+  "last_frame_path": "/Users/danilonovais/VEO3-PROJECT-DAN/project/SCENES/scene08/last_frame.png",
+  "last_frame_hash": "69a80a07b47f52573c10befd7b59da518cb4016ab5fd56f1eea3e32e51fadb85",
+  "source_image": "./image/vina3.jpg",
+  "crop_bbox": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+  ],
+  "prompt": "Return to the complete vertical 9:16 friendship collage. Every panel is now alive at the same time with controlled independent animation: one pair shares a small laugh, one pair gently pets the puppy, one mixes batter, confetti falls around the celebrating friends, the suited pair develops subtle smiles, and the emotional pair shares a supportive embrace. Preserve the exact collage grid, characters, wardrobe, props, backgrounds and identities. The camera begins close enough to perceive the animated memories and performs a large smooth cinematic dolly out with layered parallax, finishing on the complete unified mural. Every panel must contain restrained visible motion; the result must not be a still image with only a zoom effect. No dialogue, no lyrics and no generated text.",
+  "negative_prompt": "No text, no letters, no words, no subtitles, no captions, no logos, no brands, no watermark, no signatures, no readable clothing graphics, no identity drift, no face morphing, no character swapping, no age change, no skin-tone change, no hairstyle change, no beard change, no disappearing glasses, no wardrobe change, no duplicated people, no extra people, no extra arms, no extra hands, no malformed fingers, no fused limbs, no warped face, no asymmetrical eyes, no floating objects, no deformed puppy, no camera jitter, no flickering, no lighting instability, no frozen video, no static image output, no slideshow, no random transitions.",
+  "duration_seconds": 4,
+  "aspect_ratio": "9:16",
+  "model_selected": "veo3-1-first-last-frame-to-video",
+  "parameters_supported": {
+    "resolution": "1080p",
+    "generate_audio": true,
+    "prompt_adherence": "maximum",
+    "character_consistency": "maximum"
+  }
+}

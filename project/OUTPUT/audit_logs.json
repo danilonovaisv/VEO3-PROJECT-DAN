@@ -1,0 +1,44 @@
+[
+  {
+    "origem": "Ghost System Portfolio",
+    "erro_detectado": "Falha na validação do item: cachorro (flickering nas patas)",
+    "componente_afetado": "scene03/scene03_take01.mp4",
+    "solucao_aplicada": "Ajustado prompt_adherence e regenerado vídeo com nova tentativa (seed aleatória).",
+    "status": "RESOLVIDO"
+  },
+  {
+    "origem": "Ghost System Portfolio",
+    "erro_detectado": "Falha na validação do item: roupas (flickering de cores no confete)",
+    "componente_afetado": "scene05/scene05_take01.mp4",
+    "solucao_aplicada": "Ajustado prompt_adherence e regenerado vídeo com nova tentativa (seed aleatória).",
+    "status": "RESOLVIDO"
+  },
+  {
+    "origem": "Ghost System Portfolio",
+    "erro_detectado": "Falha na validação do item: dedos (deformação anatômica)",
+    "componente_afetado": "scene07/scene07_take01.mp4",
+    "solucao_aplicada": "Ajustado prompt_adherence e regenerado vídeo com nova tentativa (seed aleatória).",
+    "status": "RESOLVIDO"
+  },
+  {
+    "origem": "Ghost System Portfolio",
+    "erro_detectado": "Falha na validação do item: cachorro (flickering nas patas)",
+    "componente_afetado": "scene03/scene03_take01.mp4",
+    "solucao_aplicada": "Ajustado prompt_adherence e regenerado vídeo com nova tentativa (seed aleatória).",
+    "status": "RESOLVIDO"
+  },
+  {
+    "origem": "Ghost System Portfolio",
+    "erro_detectado": "Falha na validação do item: roupas (flickering de cores no confete)",
+    "componente_afetado": "scene05/scene05_take01.mp4",
+    "solucao_aplicada": "Ajustado prompt_adherence e regenerado vídeo com nova tentativa (seed aleatória).",
+    "status": "RESOLVIDO"
+  },
+  {
+    "origem": "Ghost System Portfolio",
+    "erro_detectado": "Falha na validação do item: dedos (deformação anatômica)",
+    "componente_afetado": "scene07/scene07_take01.mp4",
+    "solucao_aplicada": "Ajustado prompt_adherence e regenerado vídeo com nova tentativa (seed aleatória).",
+    "status": "RESOLVIDO"
+  }
+]
