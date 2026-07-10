@@ -1,0 +1,112 @@
+{
+  "project"        : {
+    "title": "Parabéns Vini — Nova Fase",
+    "format": "vertical 9:16",
+    "total_duration_seconds": 32,
+    "scene_count": 8,
+    "target_clip_duration_seconds": 4,
+    "generation_method": "Generate every scene separately using an uploaded first frame and an uploaded last frame as strict visual anchors.",
+    "frame_instruction": "Begin with the exact composition, character design, wardrobe, lighting and object placement of the uploaded first frame. Animate only the actions described in the scene prompt. Finish with the exact composition and poses represented by the uploaded last frame. Do not redesign, replace, crop or reinterpret either anchor frame.",
+    "compatibility_note": "When first-frame plus last-frame generation is selected, Flow may automatically switch from Veo 3 to a compatible Veo 2 mode. Verify the selected model and credit cost before generation.",
+    "visual_style": "Premium stylized 3D animated feature-film look, matching the supplied collage references: rounded facial geometry, expressive slightly oversized eyes, smooth skin shading, detailed fabric, soft cinematic depth of field, clean colorful gradient backgrounds, polished global illumination, warm emotional tone and natural restrained character animation.",
+    "music_edit_reference": "Modern Brazilian pop with light indie-pop and funk-pop energy, clean guitars, prominent bass, handclaps, joyful synthesizers and an uplifting final chorus. The song and vocals will be added during post-production.",
+    "generated_audio": "No spoken dialogue, no singing and no generated lyrics. Generate only subtle environmental sound effects when supported: soft clothing movement, quiet laughter, puppy sounds, bowl and spoon sounds, confetti flutter and gentle room ambience.",
+    "character_consistency_lock": {
+      "character_a": "An adult man with light skin, short warm chestnut-brown hair brushed upward and slightly to the side, a neat brown moustache, brown eyes, expressive curved eyebrows, no glasses, a slim average-height build and friendly rounded facial proportions.",
+      "character_b": "An adult man with light-to-medium skin, short dark brown almost black hair with neatly trimmed sides, black rectangular eyeglasses, a short dark beard and moustache, brown eyes, defined eyebrows, a slim average-height build and friendly rounded facial proportions.",
+      "identity_rules": "Preserve the exact face geometry, skin tone, eye color, eyebrow shape, hairstyle, hairline, moustache, beard, glasses, body proportions and relative height of both characters throughout every shot. Character A must never gain glasses or a beard. Character B must always retain his black rectangular glasses and short beard. Never swap their identities, facial features, clothing or positions unless the uploaded anchor frames explicitly require it.",
+      "wardrobe_rules": "Use the wardrobe visible in the uploaded first and last frames for each individual scene. Preserve clothing colors, fabric, collars, sleeves and accessories throughout that clip. Clothing must contain no readable graphics, words, numbers, brand marks or letter-like patterns.",
+      "performance_rules": "Natural blinking, subtle breathing, small head movements, restrained hand gestures, emotionally believable eye contact and warm genuine smiles. Avoid exaggerated rubbery animation, sudden pose changes or excessive mouth movement."
+    },
+    "universal_negative_prompt": "No on-screen text, no letters, no words, no subtitles, no captions, no birthday message, no title card, no numbers, no logos, no brands, no watermarks, no signatures, no readable shirt graphics, no signs, no labels and no typographic symbols. No identity drift, no face morphing, no age changes, no skin-tone changes, no hairstyle changes, no disappearing glasses, no new facial hair, no photorealistic humans, no extra characters, no duplicated people, no extra arms, no extra hands, no malformed fingers, no fused limbs, no warped faces, no asymmetrical eyes, no floating props, no sudden wardrobe changes, no flickering backgrounds, no unstable lighting, no camera jitter, no rapid uncontrolled movement and no random transitions."
+  },
+  "scenes"         : [
+    {
+      "scene": 1,
+      "timecode": "00:00-00:04",
+      "duration_seconds": 4,
+      "first_frame": "Upload the complete static vertical collage as the first-frame reference.",
+      "last_frame": "Upload a slightly closer version of the same collage in which the selected portraits show subtle awakened expressions.",
+      "prompt": "A complete vertical 9:16 mosaic of colorful friendship memories featuring the same two stylized 3D animated men defined in the character consistency lock fills the screen, with every panel preserving the exact subjects, outfits, props, background colors and composition shown in the uploaded anchor frames. The camera performs an extremely smooth slow dolly in toward the center of the collage while subtle cinematic parallax creates gentle depth between the panels. At first every memory is perfectly still; then several characters begin breathing softly, blinking naturally and forming restrained warm smiles, while all bodies, faces and props remain geometrically stable. Soft golden highlights glide across the mosaic, faint floating dust particles catch the light and the colorful backgrounds retain their clean polished gradients. Use premium animated-film lighting, shallow depth of field and calm emotional pacing, with quiet room ambience and barely audible fabric movement. No dialogue, no singing and absolutely no text or letter-like imagery anywhere in the frame.",
+      "transition_edit": "Cut on the musical beat into a close view of the first friendship panel.",
+      "negative_prompt": "Apply the universal negative prompt. Do not animate all panels aggressively. Do not alter the mosaic layout, panel borders or character identities."
+    },
+    {
+      "scene": 2,
+      "timecode": "00:04-00:08",
+      "duration_seconds": 4,
+      "first_frame": "Upload a close composition of the casual friendship portrait with both men standing shoulder to shoulder.",
+      "last_frame": "Upload the same composition with their arms around each other, both smiling toward the camera.",
+      "prompt": "The same two stylized 3D animated friends defined in the character consistency lock stand shoulder to shoulder against the clean light-blue gradient background from the supplied anchor frames, wearing the exact simple solid-color casual shirts shown in those frames. Character A, with chestnut hair and a neat moustache, turns slightly toward Character B; Character B, with dark hair, black rectangular glasses and a short beard, places one arm naturally around Character A's shoulder. Character A responds by resting his arm around Character B, and they share a brief genuine laugh before looking directly toward the camera with relaxed affectionate smiles. The camera makes a gentle stabilized push-in from a medium two-shot to a slightly tighter portrait, using an 50 mm cinematic lens feel, soft frontal key light, warm rim lighting and shallow depth of field. Their hands remain anatomically correct, their faces never morph and their movements stay small and believable. Include only soft clothing movement and a brief natural laugh when audio is supported; no spoken words, no singing and no visible text, graphics, logos or letters.",
+      "transition_edit": "Use a quick clean cut or a brief directional whip-pan added during editing.",
+      "negative_prompt": "Apply the universal negative prompt. No exaggerated hugging, no open-mouth facial distortion, no hand crossing through shoulders and no changing shirt colors."
+    },
+    {
+      "scene": 3,
+      "timecode": "00:08-00:12",
+      "duration_seconds": 4,
+      "first_frame": "Upload the puppy portrait with both men holding the golden puppy between them.",
+      "last_frame": "Upload the same setup with the puppy alert and happy while both men smile at each other.",
+      "prompt": "The same two stylized 3D animated friends defined in the character consistency lock sit closely together against the soft warm pastel background from the uploaded frames, wearing the exact solid-color knit sweaters shown in the anchors and gently holding a small golden retriever puppy between them. The puppy remains the same size, color and breed throughout the shot, lifts its head, pants happily, blinks and gives two small natural tail wags while Character A softly strokes the top of its head and Character B supports its chest and rubs behind one ear. The men briefly look down at the puppy, then exchange a warm affectionate smile without changing their recognizable facial designs. The camera uses a very slow stabilized lateral slide combined with a subtle push-in, maintaining a cozy medium close-up with creamy depth of field, warm diffused lighting and delicate fur detail. Include quiet puppy breathing, one soft happy bark and subtle sweater movement when audio is supported. No dialogue, no lyrics and absolutely no written material, labels, logos or letters.",
+      "transition_edit": "Cut on the puppy's final tail movement to the cooking scene.",
+      "negative_prompt": "Apply the universal negative prompt. No puppy duplication, no changing breed, no distorted paws, no tongue deformation, no unstable fur and no hands passing through the puppy."
+    },
+    {
+      "scene": 4,
+      "timecode": "00:12-00:16",
+      "duration_seconds": 4,
+      "first_frame": "Upload the cooking panel with both men wearing patterned aprons and holding bowls or utensils.",
+      "last_frame": "Upload the same kitchen composition after a small playful burst of flour, with both men laughing.",
+      "prompt": "The same two stylized 3D animated friends defined in the character consistency lock stand side by side in the bright cheerful cooking setup shown in the uploaded anchor frames, preserving the exact bowls, wooden spoon, countertop arrangement, apron colors and yellow background, while removing or avoiding every readable symbol or letter from the apron patterns. Character B steadily mixes thick cake batter inside a metal bowl as Character A lifts a small pinch of flour and playfully flicks it toward the air between them, creating one controlled soft white flour puff that remains clear of their eyes and faces. They react with spontaneous restrained laughter, glance at one another and continue holding the bowls securely without hand or utensil deformation. The camera begins in a waist-up two-shot, performs a smooth short arc to the right and adds a subtle crash push toward their expressions at the end, all with stable motion, warm high-key lighting, clean shadows and polished animated-film texture. Include gentle spoon-against-bowl sounds, a soft flour puff and brief laughter when audio is supported. No dialogue, no singing and no text, labels, packaging, numbers, logos or letters anywhere.",
+      "transition_edit": "Match the flour burst to the first burst of confetti in the next scene.",
+      "negative_prompt": "Apply the universal negative prompt. No large messy explosion, no flour covering their identities, no liquid splashing, no warped utensils and no floating bowl."
+    },
+    {
+      "scene": 5,
+      "timecode": "00:16-00:20",
+      "duration_seconds": 4,
+      "first_frame": "Upload the colorful celebration panel with both men standing beneath suspended confetti.",
+      "last_frame": "Upload the same colorful setup with both men at the top of a joyful synchronized jump.",
+      "prompt": "The same two stylized 3D animated friends defined in the character consistency lock appear in the vibrant celebration scene from the supplied anchor frames, wearing the exact colorful party outfits but with every shirt pattern converted into abstract non-letter geometric shapes. They raise their arms, bend their knees and perform one joyful synchronized jump as a controlled shower of brightly colored rectangular confetti falls around them, while their faces retain the same proportions, hairstyles, moustache, beard and black rectangular glasses. Their clothing and hair respond with subtle believable secondary motion, and they laugh naturally without exaggerated mouth distortion. The camera starts at a medium full-body view, makes a smooth energetic dolly forward and tilts slightly upward to follow the jump, creating a lively but stable music-video rhythm. Use vivid pink and warm peach tones, crisp rim lighting, soft floor shadows and premium animated-film rendering. Include a light confetti flutter, a soft landing sound and natural laughter when audio is supported. No spoken dialogue, no vocals and no written birthday message, typography, logos, symbols or letters.",
+      "transition_edit": "Cut at the peak of the jump into the controlled stillness of the formal portrait.",
+      "negative_prompt": "Apply the universal negative prompt. No multiple jumps, no levitation, no duplicated confetti clusters, no disappearing glasses and no changing facial hair."
+    },
+    {
+      "scene": 6,
+      "timecode": "00:20-00:24",
+      "duration_seconds": 4,
+      "first_frame": "Upload the formal portrait with both men standing in elegant suits and serious expressions.",
+      "last_frame": "Upload the same portrait with both men showing restrained confident smiles.",
+      "prompt": "The same two stylized 3D animated friends defined in the character consistency lock stand upright in the formal portrait from the uploaded anchor frames, preserving their exact dark tailored suits, solid dress shirts, ties, jacket lapels, pocket details and deep blue studio background, with no badges, monograms or text. They initially face forward with composed professional expressions and relaxed shoulders; Character A gives a small confident nod, Character B subtly adjusts one jacket cuff without changing the shape of his black rectangular glasses, and then both develop understated proud smiles while maintaining elegant posture. The camera performs a precise slow dolly in from a medium portrait to a tighter chest-up two-shot, using symmetrical framing, an 85 mm portrait-lens feel, soft cool key light and delicate warm edge lighting. Movement is minimal, refined and emotionally sincere, with stable facial geometry and realistic fabric folds. Include only quiet room tone and subtle jacket movement when audio is supported. No dialogue, no singing and absolutely no titles, captions, logos, numbers or letters.",
+      "transition_edit": "Use a soft cut on their final smile into the emotional friendship moment.",
+      "negative_prompt": "Apply the universal negative prompt. No tie movement without cause, no suit color changes, no aggressive grin, no face reshaping and no glasses reflection covering the eyes."
+    },
+    {
+      "scene": 7,
+      "timecode": "00:24-00:28",
+      "duration_seconds": 4,
+      "first_frame": "Upload the emotional close portrait of both men facing one another with tender expressions.",
+      "last_frame": "Upload the same composition with them in a gentle side embrace and one subtle tear being wiped away.",
+      "prompt": "The same two stylized 3D animated friends defined in the character consistency lock stand close together against the soft neutral background shown in the uploaded anchor frames, wearing the exact simple solid-color clothing from those frames. Character A's eyes become slightly moist while his facial structure remains stable, Character B notices, gives a reassuring affectionate smile and gently draws Character A into a natural side embrace. Character A uses one fingertip to discreetly wipe a single small tear from the outer corner of his eye, then both breathe out and smile with a mixture of emotion, gratitude and optimism. The camera uses a slow intimate push-in with a subtle handheld human warmth but no visible jitter, transitioning from a medium two-shot to a close portrait while preserving both faces clearly. Soft golden side light, delicate skin shading, restrained eye moisture and a creamy background create a sincere cinematic atmosphere. Include quiet breathing, soft fabric movement and one faint emotional chuckle when audio is supported. No spoken words, no singing and no letters, captions, logos, cards, signs or text.",
+      "transition_edit": "Dissolve briefly into the final wide mosaic reveal.",
+      "negative_prompt": "Apply the universal negative prompt. No excessive crying, no running tears, no melodramatic body shaking, no face melting and no anatomically incorrect embrace."
+    },
+    {
+      "scene": 8,
+      "timecode": "00:28-00:32",
+      "duration_seconds": 4,
+      "first_frame": "Upload the complete collage with every panel clearly visible and all characters in recognizable starting poses.",
+      "last_frame": "Upload the complete collage framed slightly wider with clean empty safe space reserved for post-production text outside the generated video.",
+      "prompt": "The complete vertical 9:16 living-memory collage returns, featuring the same two stylized 3D animated friends defined in the character consistency lock across every panel, with all clothing, props, puppy details, formal outfits, cooking tools, emotional poses, background colors and panel positions matching the uploaded anchor frames exactly. Every memory is now alive simultaneously but with controlled independent motion: one pair shares a small laugh, one gently pets the golden puppy, one mixes cake batter, one performs a restrained celebratory arm gesture beneath softly falling confetti, one stands proudly in formal suits, one shares a supportive embrace and the remaining portraits blink, breathe or exchange warm glances. The camera begins close enough to appreciate the moving memories, performs a smooth cinematic pullback with subtle layered parallax and finishes in a grand stable super dolly out revealing the entire vibrant collage as one unified mural. Warm golden light spreads across the panels, colorful gradients glow softly and the motion gradually slows as the image gently fades toward a clean neutral finish. Include a blended soundscape of distant laughter, soft puppy sounds, subtle bowl movement and confetti flutter when audio is supported, ending with one warm natural shared laugh. No dialogue, no singing and absolutely no generated birthday wording, names, locations, captions, titles, symbols, logos or letters; reserve all messaging for post-production.",
+      "transition_edit": "Fade to the post-production title card: Feliz aniversário, Vinicius Leal. Boa sorte em Goiânia! Add this wording only in the editor, never inside the generated clip.",
+      "negative_prompt": "Apply the universal negative prompt. No chaotic simultaneous motion, no panel overlap, no altered collage grid, no new memories, no extra characters and no generated end-card text."
+    }
+  ],
+  "post_production": {
+    "music": "Add the complete Brazilian pop birthday track externally and synchronize scene cuts to the beat.",
+    "lyrics": "Add all vocals externally. Do not ask the video model to sing or render lyrics.",
+    "final_text": "Feliz aniversário, Vinicius Leal. Boa sorte em Goiânia! ❤️",
+    "text_timing": "Place the final message only after the generated mosaic pullback, during the editorial fade or on a separate title card.",
+    "recommended_editing": "Use clean cuts, one or two short whip-pan transitions, a flour-to-confetti match cut, restrained sound design and a final fade. Avoid adding excessive transitions that compete with the character animation."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "veo3_config": {
+    "aspect_ratio": "9:16",
+    "resolution": "1080p",
+    "lighting": "studio softbox, high contrast, rim light",
+    "camera_motion": "slow dolly in, shallow depth of field",
+    "scenes": [
+      {
+        "id": 1,
+        "prompt": "A luxury dark glass bottle sitting on a highly reflective surface. Violet neon light hitting from behind. Slow camera rotation.",
+        "duration_seconds": 6
+      },
+      {
+        "id": 2,
+        "prompt": "Macro details on the texture of the bottle cap. Volumetric smoke rising slowly. High contrast studio setting.",
+        "duration_seconds": 5
+      }
+    ]
+  }
+}

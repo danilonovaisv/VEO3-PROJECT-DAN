@@ -1,0 +1,9 @@
+[
+  {
+    "origem": "Ghost System Portfolio",
+    "erro_detectado": "Error: npm error code E404 npm error 404 Not Found - GET https://registry.npmjs.org/@higgsfield%2fmcp-server - Not found",
+    "componente_afetado": "/Users/danilonovais/.gemini/config/mcp_config.json",
+    "solucao_aplicada": "Updated 'higgsfield' MCP server configuration to use the hosted URL 'https://mcp.higgsfield.ai/mcp' via the 'serverUrl' attribute, correcting the erroneous local npx command referencing the non-existent '@higgsfield/mcp-server' npm package.",
+    "status": "RESOLVIDO"
+  }
+]

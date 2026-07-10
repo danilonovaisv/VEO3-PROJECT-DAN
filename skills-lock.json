@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "skills": {
+    "higgsfield": {
+      "source": "osidemedia/higgsfield-ai-prompt-skill",
+      "sourceType": "github",
+      "skillPath": "SKILL.md",
+      "computedHash": "e89ec3e5316bd486bf7d427e36d71a28a9c1be89f7243f0e2cde6eb1bade93ff"
+    },
+    "higgsfield-generate": {
+      "source": "higgsfield-ai/skills",
+      "sourceType": "github",
+      "skillPath": "higgsfield-generate/SKILL.md",
+      "computedHash": "020b94416184578d3218e9942b57537b61a9ca59ba10ed9b47f207205dd82141"
+    },
+    "higgsfield-marketplace-cards": {
+      "source": "higgsfield-ai/skills",
+      "sourceType": "github",
+      "skillPath": "higgsfield-marketplace-cards/SKILL.md",
+      "computedHash": "7a08d374b9f962737fb8c8ff7f8e323fc4d2ab02281b6723c4631146b4892701"
+    },
+    "higgsfield-operator": {
+      "source": "jmsktm/claude-settings",
+      "sourceType": "github",
+      "skillPath": "skills/higgsfield-operator/SKILL.md",
+      "computedHash": "9399b9e879768f15b74a85dc58ac384b1e5e70131deae295d95488c4a8af5af4"
+    },
+    "higgsfield-product-photoshoot": {
+      "source": "higgsfield-ai/skills",
+      "sourceType": "github",
+      "skillPath": "higgsfield-product-photoshoot/SKILL.md",
+      "computedHash": "11ed02298e09d067f96b7347d34e1dea8abb3ca058f714ac3cf70602176a4263"
+    },
+    "higgsfield-soul-id": {
+      "source": "higgsfield-ai/skills",
+      "sourceType": "github",
+      "skillPath": "higgsfield-soul-id/SKILL.md",
+      "computedHash": "ff8418fe5fe936d65898601e28bb282c4c47c0fc0cd5c3e54e1c75565609683a"
+    },
+    "higgsfield-websites": {
+      "source": "higgsfield-ai/skills",
+      "sourceType": "github",
+      "skillPath": "higgsfield-websites/SKILL.md",
+      "computedHash": "72c997cc4a7ef3879bd645925150809b4301a17e4dd934961f16b81c02955892"
+    },
+    "seedance-anime-action": {
+      "source": "beshuaxian/higgsfield-seedance2-jineng",
+      "sourceType": "github",
+      "skillPath": "skills/08-anime-action/zh-CN/SKILL.md",
+      "computedHash": "fa9d69fbce9b2c423d4a52dbdd064b070e13618428fcbbc7b1718a6b30b8bde0"
+    },
+    "seedance-comic-to-video": {
+      "source": "beshuaxian/higgsfield-seedance2-jineng",
+      "sourceType": "github",
+      "skillPath": "skills/04-comic-to-video/zh-CN/SKILL.md",
+      "computedHash": "54b0c4ece5e338eb077214d1601289c6f46c396cfd5dbbab6582e70b8e9395ed"
+    },
+    "seedance-music-video": {
+      "source": "beshuaxian/higgsfield-seedance2-jineng",
+      "sourceType": "github",
+      "skillPath": "skills/10-music-video/zh-CN/SKILL.md",
+      "computedHash": "6d8d3bdedf650be0630569a4be16b61d240bd4d8cf61043ce806ec5b3a2364b8"
+    }
+  }
+}

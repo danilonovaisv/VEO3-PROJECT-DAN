@@ -1,0 +1,24 @@
+{
+  "mcpServers": {
+    "veo3-api": {
+      "command": "node",
+      "args": [
+        "./node_modules/@google/veo3-mcp-server/build/index.js"
+      ],
+      "env": {
+        "VEO3_API_KEY": "${VEO_API_KEY}"
+      }
+    },
+    "local-fs": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "./image",
+        "./roteiro",
+        "./music",
+        "./output"
+      ]
+    }
+  }
+}
